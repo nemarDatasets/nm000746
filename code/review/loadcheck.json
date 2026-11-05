@@ -1,0 +1,2540 @@
+{
+ "id": "zenodo_22314784",
+ "n_files": 90,
+ "checked": 90,
+ "files": [
+  {
+   "file": "sub-01/nirs/sub-01_task-highcomplexity_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub01\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 52059,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.14277643437191276
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-01/nirs/sub-01_task-lowcomplexity_acq-tf_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub01\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 47757,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1399611981162901
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-01/nirs/sub-01_task-restingstate_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub01\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 11180,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.11517329084974424
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-02/nirs/sub-02_task-highcomplexity_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub02\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 90912,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 4,
+   "annotations": 4,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02877806721577206
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-02/nirs/sub-02_task-lowcomplexity_acq-tf_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub02\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 40227,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.029235830916995272
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-02/nirs/sub-02_task-restingstate_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub02\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 10754,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.032302831424465245
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-03/nirs/sub-03_task-highcomplexity_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub03\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 45407,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06477352803087269
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-03/nirs/sub-03_task-lowcomplexity_acq-tf_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub03\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 41414,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06660456114553279
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-03/nirs/sub-03_task-restingstate_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub03\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 10509,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06863399338094296
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-04/nirs/sub-04_task-highcomplexity_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub04\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 45347,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.017936697727245394
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-04/nirs/sub-04_task-lowcomplexity_acq-tf_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub04\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 50638,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.020484910378117477
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-04/nirs/sub-04_task-restingstate_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub04\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 10502,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.020599349316378825
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-05/nirs/sub-05_task-highcomplexity_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub05\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 55771,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 11,
+   "annotations": 11,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.045486417868054366
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-05/nirs/sub-05_task-lowcomplexity_acq-tf_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub05\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 45334,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.04893491360584194
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-05/nirs/sub-05_task-restingstate_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub05\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 10543,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05514523693673532
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-06/nirs/sub-06_task-highcomplexity_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub06\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 49619,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 11,
+   "annotations": 11,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05503841424753907
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-06/nirs/sub-06_task-lowcomplexity_acq-tf_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub06\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 24.999999999999996,
+   "n_times": 46730,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05043027270073819
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-06/nirs/sub-06_task-restingstate_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub06\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 11558,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.057319616045206925
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-07/nirs/sub-07_task-highcomplexity_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub07\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 24.999999999999996,
+   "n_times": 48045,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08170315704466839
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-07/nirs/sub-07_task-lowcomplexity_acq-tf_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub07\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 29389,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09350581613935288
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-07/nirs/sub-07_task-restingstate_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub07\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 10597,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1091155433392819
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-08/nirs/sub-08_task-highcomplexity_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub08\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.000000000000004,
+   "n_times": 51704,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.055206271953820704
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-08/nirs/sub-08_task-lowcomplexity_acq-tf_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub08\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 24.999999999999996,
+   "n_times": 46581,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05044552953349282
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-08/nirs/sub-08_task-restingstate_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub08\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 10603,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06652829471193213
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-09/nirs/sub-09_task-highcomplexity_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub09\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 46689,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03894040439848251
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-09/nirs/sub-09_task-lowcomplexity_acq-tf_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub09\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 45234,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.031814561536349005
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-09/nirs/sub-09_task-restingstate_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub09\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 10581,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.025176991749745904
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-10/nirs/sub-10_task-highcomplexity_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub10\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 35460,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06561274836958311
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-10/nirs/sub-10_task-lowcomplexity_acq-tf_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub10\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 45857,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07380671477413128
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-10/nirs/sub-10_task-restingstate_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub10\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 10650,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07622523924877025
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-11/nirs/sub-11_task-highcomplexity_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub11\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 50689,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.037292463242984686
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-11/nirs/sub-11_task-lowcomplexity_acq-tf_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub11\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 61643,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05608365162560676
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-11/nirs/sub-11_task-restingstate_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub11\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 10684,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.053314168695280884
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-12/nirs/sub-12_task-highcomplexity_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub12\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 46659,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1330718346325633
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-12/nirs/sub-12_task-lowcomplexity_acq-tf_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub12\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 28697,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.13261405002293333
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-12/nirs/sub-12_task-restingstate_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub12\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 10570,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.20886224394558045
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-13/nirs/sub-13_task-highcomplexity_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub13\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 29062,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.014137258739489069
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-13/nirs/sub-13_task-lowcomplexity_acq-tf_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub13\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 28878,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.013488765961876967
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-13/nirs/sub-13_task-restingstate_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub13\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 12144,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.014480586488497314
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-14/nirs/sub-14_task-highcomplexity_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub14\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 48697,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.048339811507571225
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-14/nirs/sub-14_task-lowcomplexity_acq-tf_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub14\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 31378,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05609128723573188
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-14/nirs/sub-14_task-restingstate_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub14\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 11643,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07719417394699632
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-15/nirs/sub-15_task-highcomplexity_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub15\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 24.999999999999996,
+   "n_times": 28980,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03560636575463747
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-15/nirs/sub-15_task-lowcomplexity_acq-tf_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub15\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 14671,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03555295831301438
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-15/nirs/sub-15_task-restingstate_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub15\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 12756,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.033523546833518436
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-16/nirs/sub-16_task-highcomplexity_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub16\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 89539,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08569331042022989
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-16/nirs/sub-16_task-lowcomplexity_acq-tf_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub16\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 24.999999999999996,
+   "n_times": 46636,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09204859294798652
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-16/nirs/sub-16_task-restingstate_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub16\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 11487,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06423947187967487
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-17/nirs/sub-17_task-highcomplexity_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub17\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 138293,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.04376218282350496
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-17/nirs/sub-17_task-lowcomplexity_acq-tf_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub17\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 12496,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.046539288387405696
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-17/nirs/sub-17_task-restingstate_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub17\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 10703,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.04621883582719695
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-18/nirs/sub-18_task-highcomplexity_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub18\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 49823,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03273008822615766
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-18/nirs/sub-18_task-lowcomplexity_acq-tf_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub18\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 44907,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0334548812401563
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-18/nirs/sub-18_task-restingstate_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub18\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 11371,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03302000026708604
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-19/nirs/sub-19_task-highcomplexity_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub19\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 34405,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05422969901936527
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-19/nirs/sub-19_task-lowcomplexity_acq-tf_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub19\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.000000000000004,
+   "n_times": 17027,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05892941068352543
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-19/nirs/sub-19_task-restingstate_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub19\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 11291,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06478878477176339
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-20/nirs/sub-20_task-highcomplexity_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub20\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 52087,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.024276720041200347
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-20/nirs/sub-20_task-lowcomplexity_acq-tf_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub20\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 23500,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02401732502079215
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-20/nirs/sub-20_task-restingstate_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub20\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 10644,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03359983516019054
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-21/nirs/sub-21_task-highcomplexity_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub21\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 30139,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1488875459453445
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-21/nirs/sub-21_task-lowcomplexity_acq-tf_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub21\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 33251,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.16798398790815464
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-21/nirs/sub-21_task-restingstate_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub21\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 10734,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2260436216603391
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-22/nirs/sub-22_task-highcomplexity_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub22\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 48394,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.10192864509142983
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-22/nirs/sub-22_task-lowcomplexity_acq-tf_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub22\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 23772,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.10302730217187911
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-22/nirs/sub-22_task-restingstate_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub22\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 12043,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.10855099344424887
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-23/nirs/sub-23_task-highcomplexity_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub23\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 24.999999999999996,
+   "n_times": 31248,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08856196963493783
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-23/nirs/sub-23_task-lowcomplexity_acq-tf_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub23\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 23874,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1008910416237449
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-23/nirs/sub-23_task-restingstate_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub23\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 10800,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09706111769830966
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-24/nirs/sub-24_task-highcomplexity_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub24\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 48158,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.23304727996772973
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-24/nirs/sub-24_task-lowcomplexity_acq-tf_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub24\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 31307,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.17691030991772888
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-24/nirs/sub-24_task-restingstate_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub24\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 11884,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.18078606631238647
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-25/nirs/sub-25_task-highcomplexity_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub25\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 49757,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 7,
+   "annotations": 7,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.15380846838250206
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-25/nirs/sub-25_task-lowcomplexity_acq-tf_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub25\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 10795,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.17893206328895855
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-25/nirs/sub-25_task-restingstate_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub25\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 35896,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.15365592953176724
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-26/nirs/sub-26_task-highcomplexity_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub26\nhandedness: L"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 49688,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 7,
+   "annotations": 7,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.11293022465852406
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-26/nirs/sub-26_task-lowcomplexity_acq-tf_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub26\nhandedness: L"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 22075,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.13184347963223075
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-26/nirs/sub-26_task-restingstate_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub26\nhandedness: L"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 13603,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1573943213895439
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-27/nirs/sub-27_task-highcomplexity_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub27\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 48116,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05329892205890741
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-27/nirs/sub-27_task-lowcomplexity_acq-tf_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub27\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 45942,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06076046274875283
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-27/nirs/sub-27_task-restingstate_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub27\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 10667,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.056518526178936976
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-28/nirs/sub-28_task-highcomplexity_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub28\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 48712,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.021194451478406325
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-28/nirs/sub-28_task-lowcomplexity_acq-tf_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub28\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 45232,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.015701286902233637
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-28/nirs/sub-28_task-restingstate_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub28\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 11184,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.025283799331700454
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-29/nirs/sub-29_task-highcomplexity_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub29\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 20498,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.04113767025337526
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-29/nirs/sub-29_task-lowcomplexity_acq-tf_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub29\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 16069,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.033279404807767
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-29/nirs/sub-29_task-restingstate_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub29\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 11316,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.036529523299467084
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-30/nirs/sub-30_task-highcomplexity_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub30\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 24.999999999999996,
+   "n_times": 30331,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.12516775315826226
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-30/nirs/sub-30_task-lowcomplexity_acq-tf_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub30\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 84722,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.14936822912000258
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-30/nirs/sub-30_task-restingstate_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\noriginal_id: sub30\nhandedness: R"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 10829,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.11946864516725009
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  }
+ ],
+ "n_bad": 0,
+ "types_total": {
+  "fnirs_cw_amplitude": 4320
+ },
+ "sfreqs": [
+  24.999999999999996,
+  25.0,
+  25.000000000000004,
+  75.00018750046874,
+  75.00018750046875
+ ],
+ "annotations_total": 139,
+ "verdict": "LOAD_OK",
+ "seconds": 30.5
+}

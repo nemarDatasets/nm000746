@@ -58,3 +58,8 @@ Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual 
 - The census paper search proposed doi:10.31219/osf.io/6y2ze by title similarity only; it is not related to this dataset. No associated paper is identified..
 - 7 recordings (sub-01 high and low, sub-02 high and low, sub-16 high, sub-17 high, sub-30 low) are sampled at 75.0002 Hz; the release README states 25 Hz, which holds for the other 83..
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/zenodo_22314784/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/qc/: unit check OK; channel layout CONSISTENT, 2 outlier recordings.

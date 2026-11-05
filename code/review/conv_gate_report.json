@@ -1,0 +1,44 @@
+{
+ "id": "zenodo_22314784",
+ "cid": "zenodo:22314784",
+ "validator": {
+  "rc": 0,
+  "errors": 0,
+  "warnings": 2135,
+  "codes": {
+   "warning:SIDECAR_KEY_RECOMMENDED": 1864,
+   "warning:JSON_KEY_RECOMMENDED": 271
+  },
+  "schema": "1.2.7",
+  "validator": null
+ },
+ "roundtrip": {
+  "n": 90,
+  "ok": 90,
+  "data_exact": 90,
+  "n_times_ok": 90,
+  "time_equal": 90,
+  "mne_ok": 90
+ },
+ "events": {
+  "expected": 139,
+  "tsv": 139,
+  "src_stim_rows": 139,
+  "duplicate_rows": 2,
+  "placeholder_rows": 0,
+  "from_source_events_tsv": 64
+ },
+ "warnings": [],
+ "privacy": {
+  "n_files": 402,
+  "findings": 0,
+  "kinds": {},
+  "tokens_checked": 0
+ },
+ "files": 402,
+ "bytes": 1859498632,
+ "subjects": 30,
+ "hours": 28.641,
+ "verdict": "GATE_OK",
+ "reasons": []
+}

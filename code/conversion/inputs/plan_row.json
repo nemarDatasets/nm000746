@@ -1,0 +1,18 @@
+{
+ "id": "zenodo_22314784",
+ "cid": "zenodo:22314784",
+ "decision": "convert",
+ "reason": "",
+ "family": "snirf",
+ "fam_order": "1",
+ "hours": "28.64",
+ "participants": "30",
+ "format": "snirf",
+ "device": "Artinis",
+ "licence": "CC-BY-4.0",
+ "size_gb": "4.84",
+ "n_files": "4",
+ "bids_compliant": "partial",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/zenodo/22314784",
+ "title": "Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity"
+}

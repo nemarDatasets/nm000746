@@ -1,0 +1,3035 @@
+{
+ "cid": "zenodo:22314784",
+ "code": "census-2026-11-04c",
+ "target_dir": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/zenodo/22314784",
+ "time": "2026-11-04T13:54:57Z",
+ "recordings": [
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 47757,
+   "n_series": 48,
+   "fs": 75.0002,
+   "fp": "779225d91ea4d3a3",
+   "duration_s": 636.7583019778614,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-1/nirs/sub-1_task-lowcomplexity_acq-tf_nirs.snirf",
+   "size": 29802038
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 45857,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "9657288d30a86b87",
+   "duration_s": 1834.28,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-10/nirs/sub-10_task-lowcomplexity_acq-tf_nirs.snirf",
+   "size": 28662038
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 61643,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "45e3d46d494942c9",
+   "duration_s": 2465.72,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "C",
+    "R",
+    "Z"
+   ],
+   "n_events": 9,
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-11/nirs/sub-11_task-lowcomplexity_acq-tf_nirs.snirf",
+   "size": 38142522
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 28697,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "99165f180662d071",
+   "duration_s": 1147.88,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-12/nirs/sub-12_task-lowcomplexity_acq-tf_nirs.snirf",
+   "size": 18366038
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 28878,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "cf584bd96fe7fa8e",
+   "duration_s": 1155.12,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-13/nirs/sub-13_task-lowcomplexity_acq-tf_nirs.snirf",
+   "size": 18474638
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 31378,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "1c610766f34eac3a",
+   "duration_s": 1255.12,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-14/nirs/sub-14_task-lowcomplexity_acq-tf_nirs.snirf",
+   "size": 19974638
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 14671,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "80da7dba74ac1071",
+   "duration_s": 586.84,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-15/nirs/sub-15_task-lowcomplexity_acq-tf_nirs.snirf",
+   "size": 9950438
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 46636,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "b30a4e0581e12527",
+   "duration_s": 1865.44,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-16/nirs/sub-16_task-lowcomplexity_acq-tf_nirs.snirf",
+   "size": 29129438
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 12496,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "a48860f32563f5ad",
+   "duration_s": 499.84,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-17/nirs/sub-17_task-lowcomplexity_acq-tf_nirs.snirf",
+   "size": 8645438
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 44907,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "db10c96e2d12f90d",
+   "duration_s": 1796.28,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-18/nirs/sub-18_task-lowcomplexity_acq-tf_nirs.snirf",
+   "size": 28092038
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 17027,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "ee6cf174eea1c165",
+   "duration_s": 681.08,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-19/nirs/sub-19_task-lowcomplexity_acq-tf_nirs.snirf",
+   "size": 11364038
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 40227,
+   "n_series": 48,
+   "fs": 75.0002,
+   "fp": "4c28ee4c742f1f12",
+   "duration_s": 536.3585697104808,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-2/nirs/sub-2_task-lowcomplexity_acq-tf_nirs.snirf",
+   "size": 25284038
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 23500,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "96cd12bba5b3f76e",
+   "duration_s": 940.0,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-20/nirs/sub-20_task-lowcomplexity_acq-tf_nirs.snirf",
+   "size": 15247838
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 33251,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "4d7f9433ec219914",
+   "duration_s": 1330.04,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-21/nirs/sub-21_task-lowcomplexity_acq-tf_nirs.snirf",
+   "size": 21098438
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 23772,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "8095666d3dfe5fc9",
+   "duration_s": 950.88,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-22/nirs/sub-22_task-lowcomplexity_acq-tf_nirs.snirf",
+   "size": 15411038
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 23874,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "22e997c1807bd551",
+   "duration_s": 954.96,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-23/nirs/sub-23_task-lowcomplexity_acq-tf_nirs.snirf",
+   "size": 15472238
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 31307,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "78966bd8a0fa00aa",
+   "duration_s": 1252.28,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-24/nirs/sub-24_task-lowcomplexity_acq-tf_nirs.snirf",
+   "size": 19932038
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 10795,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "601a0b4584de9437",
+   "duration_s": 431.8,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-25/nirs/sub-25_task-lowcomplexity_acq-tf_nirs.snirf",
+   "size": 7624838
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 22075,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "1de7740e43fc62ca",
+   "duration_s": 883.0,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-26/nirs/sub-26_task-lowcomplexity_acq-tf_nirs.snirf",
+   "size": 14392838
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 45942,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "71f79a0e846e6dbc",
+   "duration_s": 1837.68,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "C",
+    "R",
+    "Z"
+   ],
+   "n_events": 7,
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-27/nirs/sub-27_task-lowcomplexity_acq-tf_nirs.snirf",
+   "size": 28723010
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 45232,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "c2fd088393974d5d",
+   "duration_s": 1809.28,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-28/nirs/sub-28_task-lowcomplexity_acq-tf_nirs.snirf",
+   "size": 28287038
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 16069,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "70487b4c15fe5ace",
+   "duration_s": 642.76,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-29/nirs/sub-29_task-lowcomplexity_acq-tf_nirs.snirf",
+   "size": 10789238
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 41414,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "f20445eb8a06596a",
+   "duration_s": 1656.56,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-3/nirs/sub-3_task-lowcomplexity_acq-tf_nirs.snirf",
+   "size": 25996238
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 84722,
+   "n_series": 48,
+   "fs": 75.0002,
+   "fp": "1c2f2f7c694dd9a7",
+   "duration_s": 1129.6236543369216,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-30/nirs/sub-30_task-lowcomplexity_acq-tf_nirs.snirf",
+   "size": 51981038
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 50638,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "200ea62ce591c090",
+   "duration_s": 2025.52,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "C",
+    "R",
+    "Z"
+   ],
+   "n_events": 9,
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-4/nirs/sub-4_task-lowcomplexity_acq-tf_nirs.snirf",
+   "size": 31539522
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 45334,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "0daaaa3ce7fee95b",
+   "duration_s": 1813.36,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-5/nirs/sub-5_task-lowcomplexity_acq-tf_nirs.snirf",
+   "size": 28348238
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 46730,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "fb0e8959ac22ab79",
+   "duration_s": 1869.2,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-6/nirs/sub-6_task-lowcomplexity_acq-tf_nirs.snirf",
+   "size": 29185838
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 29389,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "8990806b76a26b2d",
+   "duration_s": 1175.56,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-7/nirs/sub-7_task-lowcomplexity_acq-tf_nirs.snirf",
+   "size": 18781238
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 46581,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "5cf487aa5419cf6f",
+   "duration_s": 1863.24,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-8/nirs/sub-8_task-lowcomplexity_acq-tf_nirs.snirf",
+   "size": 29096438
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 45234,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "3663d3816485db4e",
+   "duration_s": 1809.36,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-9/nirs/sub-9_task-lowcomplexity_acq-tf_nirs.snirf",
+   "size": 28288238
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 11180,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "b4f9486b41653588",
+   "duration_s": 447.2,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-1/nirs/sub-1_task-restingstate_nirs.snirf",
+   "size": 7851396
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 10650,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "ce4840a22afc2b33",
+   "duration_s": 426.0,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-10/nirs/sub-10_task-restingstate_nirs.snirf",
+   "size": 7533396
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 10684,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "4ac826150a7d4677",
+   "duration_s": 427.36,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-11/nirs/sub-11_task-restingstate_nirs.snirf",
+   "size": 7553796
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 10570,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "93fb70c3081aa208",
+   "duration_s": 422.8,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-12/nirs/sub-12_task-restingstate_nirs.snirf",
+   "size": 7485396
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 12144,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "dc378b9c02072f13",
+   "duration_s": 485.76,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-13/nirs/sub-13_task-restingstate_nirs.snirf",
+   "size": 8429796
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 11643,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "840fde9047e1d3fc",
+   "duration_s": 465.72,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-14/nirs/sub-14_task-restingstate_nirs.snirf",
+   "size": 8129196
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 12756,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "bae1bc5842d812f7",
+   "duration_s": 510.24,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-15/nirs/sub-15_task-restingstate_nirs.snirf",
+   "size": 8801438
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 11487,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "278d2e4c6d195e2c",
+   "duration_s": 459.48,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-16/nirs/sub-16_task-restingstate_nirs.snirf",
+   "size": 8035596
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 10703,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "13afdf4134054615",
+   "duration_s": 428.12,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-17/nirs/sub-17_task-restingstate_nirs.snirf",
+   "size": 7569638
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 11371,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "d2486bd9e7788099",
+   "duration_s": 454.84,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-18/nirs/sub-18_task-restingstate_nirs.snirf",
+   "size": 7970438
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 11291,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "5073914682b7a95f",
+   "duration_s": 451.64,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-19/nirs/sub-19_task-restingstate_nirs.snirf",
+   "size": 7917996
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 10754,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "ec0876cb18d9b54b",
+   "duration_s": 430.16,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-2/nirs/sub-2_task-restingstate_nirs.snirf",
+   "size": 7595796
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 10644,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "e01fcd813d214752",
+   "duration_s": 425.76,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-20/nirs/sub-20_task-restingstate_nirs.snirf",
+   "size": 7529796
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 10734,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "f1dd2a9ada249b5d",
+   "duration_s": 429.36,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-21/nirs/sub-21_task-restingstate_nirs.snirf",
+   "size": 7583796
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 12043,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "c0c41c563f75cc3e",
+   "duration_s": 481.72,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-22/nirs/sub-22_task-restingstate_nirs.snirf",
+   "size": 8369196
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 10800,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "e1674c8106d31d32",
+   "duration_s": 432.0,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-23/nirs/sub-23_task-restingstate_nirs.snirf",
+   "size": 7623396
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 11884,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "43d0f838ce0ddbce",
+   "duration_s": 475.36,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-24/nirs/sub-24_task-restingstate_nirs.snirf",
+   "size": 8273796
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 35896,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "36d576a7b0069114",
+   "duration_s": 1435.84,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-25/nirs/sub-25_task-restingstate_nirs.snirf",
+   "size": 22680996
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 13603,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "4268dbf5bc65a4a6",
+   "duration_s": 544.12,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-26/nirs/sub-26_task-restingstate_nirs.snirf",
+   "size": 9309638
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 10667,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "d0273b5e728f42f7",
+   "duration_s": 426.68,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-27/nirs/sub-27_task-restingstate_nirs.snirf",
+   "size": 7543596
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 11184,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "6233ca6c939e27ea",
+   "duration_s": 447.36,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-28/nirs/sub-28_task-restingstate_nirs.snirf",
+   "size": 7853796
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 11316,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "c7af9ec997c0ffd5",
+   "duration_s": 452.64,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-29/nirs/sub-29_task-restingstate_nirs.snirf",
+   "size": 7932996
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 10509,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "a5eef882d5bb2984",
+   "duration_s": 420.36,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-3/nirs/sub-3_task-restingstate_nirs.snirf",
+   "size": 7448796
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 10829,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "1295c839d4d6a32c",
+   "duration_s": 433.16,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-30/nirs/sub-30_task-restingstate_nirs.snirf",
+   "size": 7640796
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 10502,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "a13a7e1e1e132488",
+   "duration_s": 420.08,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-4/nirs/sub-4_task-restingstate_nirs.snirf",
+   "size": 7444596
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 10543,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "8cdc9889c083f328",
+   "duration_s": 421.72,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-5/nirs/sub-5_task-restingstate_nirs.snirf",
+   "size": 7469196
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 11558,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "f103537acb04ab80",
+   "duration_s": 462.32,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-6/nirs/sub-6_task-restingstate_nirs.snirf",
+   "size": 8078196
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 10597,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "58425a0d838f6cd6",
+   "duration_s": 423.88,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-7/nirs/sub-7_task-restingstate_nirs.snirf",
+   "size": 7501596
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 10603,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "75cb16d538958cef",
+   "duration_s": 424.12,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-8/nirs/sub-8_task-restingstate_nirs.snirf",
+   "size": 7505196
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 10581,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "01acc5be172c242a",
+   "duration_s": 423.24,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-9/nirs/sub-9_task-restingstate_nirs.snirf",
+   "size": 7491996
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 52059,
+   "n_series": 48,
+   "fs": 75.0002,
+   "fp": "dd822a7976ab28e7",
+   "duration_s": 694.1181490182693,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-1/nirs/sub-1_task-td_nirs.snirf",
+   "size": 32383238
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 35460,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "9ca228a70611068b",
+   "duration_s": 1418.4,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-10/nirs/sub-10_task-td_nirs.snirf",
+   "size": 22423838
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 50689,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "b306c599f91e04f5",
+   "duration_s": 2027.56,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "C",
+    "R",
+    "Z"
+   ],
+   "n_events": 7,
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-11/nirs/sub-11_task-td_nirs.snirf",
+   "size": 31571210
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 46659,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "b1eb9312715bab05",
+   "duration_s": 1866.36,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "C",
+    "R",
+    "Z"
+   ],
+   "n_events": 9,
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-12/nirs/sub-12_task-td_nirs.snirf",
+   "size": 29152122
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 29062,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "e7cbbc9e9aa55e8e",
+   "duration_s": 1162.48,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-13/nirs/sub-13_task-td_nirs.snirf",
+   "size": 18585038
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 48697,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "d8afc720db1e0e86",
+   "duration_s": 1947.88,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "C",
+    "R",
+    "Z"
+   ],
+   "n_events": 9,
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-14/nirs/sub-14_task-td_nirs.snirf",
+   "size": 30374922
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 28980,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "ee1c7aac5cc382bb",
+   "duration_s": 1159.2,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "C",
+    "R",
+    "Z"
+   ],
+   "n_events": 9,
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-15/nirs/sub-15_task-td_nirs.snirf",
+   "size": 18544722
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 89539,
+   "n_series": 48,
+   "fs": 75.0002,
+   "fp": "db8e6a4fe9d99f52",
+   "duration_s": 1193.850149732934,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-16/nirs/sub-16_task-td_nirs.snirf",
+   "size": 54871238
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 138293,
+   "n_series": 48,
+   "fs": 75.0002,
+   "fp": "1fe34bf3f24a53c9",
+   "duration_s": 1843.9017495953342,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-17/nirs/sub-17_task-td_nirs.snirf",
+   "size": 84123638
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 49823,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "5485ef25097e099d",
+   "duration_s": 1992.92,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "C",
+    "R",
+    "Z"
+   ],
+   "n_events": 7,
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-18/nirs/sub-18_task-td_nirs.snirf",
+   "size": 31051610
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 34405,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "755dfa93e9dc4445",
+   "duration_s": 1376.2,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-19/nirs/sub-19_task-td_nirs.snirf",
+   "size": 21790838
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 90912,
+   "n_series": 48,
+   "fs": 75.0002,
+   "fp": "5849a2db3af3cb93",
+   "duration_s": 1212.156767581953,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z",
+    "Z"
+   ],
+   "n_events": 4,
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-2/nirs/sub-2_task-td_nirs.snirf",
+   "size": 55522836
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 52087,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "9fc53ebfc65d2291",
+   "duration_s": 2083.48,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "C",
+    "R",
+    "Z"
+   ],
+   "n_events": 7,
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-20/nirs/sub-20_task-td_nirs.snirf",
+   "size": 32410010
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 30139,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "4dff3b7283add3a4",
+   "duration_s": 1205.56,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-21/nirs/sub-21_task-td_nirs.snirf",
+   "size": 19231238
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 48394,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "8084643a2a6260c3",
+   "duration_s": 1935.76,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "C",
+    "R",
+    "Z"
+   ],
+   "n_events": 9,
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-22/nirs/sub-22_task-td_nirs.snirf",
+   "size": 30193122
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 31248,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "dfc44ab93bc2aad7",
+   "duration_s": 1249.92,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-23/nirs/sub-23_task-td_nirs.snirf",
+   "size": 19896638
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 48158,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "aeda0e9fcbd9624f",
+   "duration_s": 1926.32,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "C",
+    "R",
+    "Z"
+   ],
+   "n_events": 9,
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-24/nirs/sub-24_task-td_nirs.snirf",
+   "size": 30051522
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 49757,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "22836546ecf97127",
+   "duration_s": 1990.28,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "C",
+    "R",
+    "Z"
+   ],
+   "n_events": 9,
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-25/nirs/sub-25_task-td_nirs.snirf",
+   "size": 31012058
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 49688,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "32ed5a2412ac5833",
+   "duration_s": 1987.52,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "C",
+    "R",
+    "Z"
+   ],
+   "n_events": 9,
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-26/nirs/sub-26_task-td_nirs.snirf",
+   "size": 30970658
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 48116,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "f869ec322e0f9d73",
+   "duration_s": 1924.64,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "C",
+    "R",
+    "Z"
+   ],
+   "n_events": 7,
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-27/nirs/sub-27_task-td_nirs.snirf",
+   "size": 30027410
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 48712,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "08c1f8e6f7417cd8",
+   "duration_s": 1948.48,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-28/nirs/sub-28_task-td_nirs.snirf",
+   "size": 30375038
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 20498,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "e4b8c76d09c51b73",
+   "duration_s": 819.92,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-29/nirs/sub-29_task-td_nirs.snirf",
+   "size": 13446638
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 45407,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "96c17bf01cc64a58",
+   "duration_s": 1816.28,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-3/nirs/sub-3_task-td_nirs.snirf",
+   "size": 28392038
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 30331,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "13ce850ef9b39749",
+   "duration_s": 1213.24,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-30/nirs/sub-30_task-td_nirs.snirf",
+   "size": 19346438
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 45347,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "4a4537b03c7a2b35",
+   "duration_s": 1813.88,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "Z"
+   ],
+   "n_events": 3,
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-4/nirs/sub-4_task-td_nirs.snirf",
+   "size": 28356038
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 55771,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "c2b8d11e78b71f01",
+   "duration_s": 2230.84,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "C",
+    "R",
+    "Z"
+   ],
+   "n_events": 13,
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-5/nirs/sub-5_task-td_nirs.snirf",
+   "size": 34620554
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 49619,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "0dea8de5f1e890ff",
+   "duration_s": 1984.76,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "C",
+    "R",
+    "Z"
+   ],
+   "n_events": 13,
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-6/nirs/sub-6_task-td_nirs.snirf",
+   "size": 30929354
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 48045,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "4a0130224a8d10ba",
+   "duration_s": 1921.8,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "C",
+    "R",
+    "Z"
+   ],
+   "n_events": 9,
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-7/nirs/sub-7_task-td_nirs.snirf",
+   "size": 29983722
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 51704,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "d0952d5eaaee8a4e",
+   "duration_s": 2068.16,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "C",
+    "R",
+    "Z"
+   ],
+   "n_events": 9,
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-8/nirs/sub-8_task-td_nirs.snirf",
+   "size": 32179122
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 46689,
+   "n_series": 48,
+   "fs": 25.0,
+   "fp": "e77d12cf29e77964",
+   "duration_s": 1867.56,
+   "n_pairs": 24,
+   "n_sources": 10,
+   "n_detectors": 8,
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "C",
+    "R",
+    "Z"
+   ],
+   "n_events": 9,
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-9/nirs/sub-9_task-td_nirs.snirf",
+   "size": 29170122
+  }
+ ],
+ "sidecars": [
+  {
+   "SamplingFrequency": 75.0002,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "lowcomplexity",
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-1/nirs/sub-1_task-lowcomplexity_acq-tf_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "lowcomplexity",
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-10/nirs/sub-10_task-lowcomplexity_acq-tf_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "lowcomplexity",
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-11/nirs/sub-11_task-lowcomplexity_acq-tf_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "lowcomplexity",
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-12/nirs/sub-12_task-lowcomplexity_acq-tf_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "lowcomplexity",
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-13/nirs/sub-13_task-lowcomplexity_acq-tf_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "lowcomplexity",
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-14/nirs/sub-14_task-lowcomplexity_acq-tf_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "lowcomplexity",
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-15/nirs/sub-15_task-lowcomplexity_acq-tf_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "lowcomplexity",
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-16/nirs/sub-16_task-lowcomplexity_acq-tf_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "lowcomplexity",
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-17/nirs/sub-17_task-lowcomplexity_acq-tf_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "lowcomplexity",
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-18/nirs/sub-18_task-lowcomplexity_acq-tf_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "lowcomplexity",
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-19/nirs/sub-19_task-lowcomplexity_acq-tf_nirs.json"
+  },
+  {
+   "SamplingFrequency": 75.0002,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "lowcomplexity",
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-2/nirs/sub-2_task-lowcomplexity_acq-tf_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "lowcomplexity",
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-20/nirs/sub-20_task-lowcomplexity_acq-tf_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "lowcomplexity",
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-21/nirs/sub-21_task-lowcomplexity_acq-tf_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "lowcomplexity",
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-22/nirs/sub-22_task-lowcomplexity_acq-tf_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "lowcomplexity",
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-23/nirs/sub-23_task-lowcomplexity_acq-tf_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "lowcomplexity",
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-24/nirs/sub-24_task-lowcomplexity_acq-tf_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "lowcomplexity",
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-25/nirs/sub-25_task-lowcomplexity_acq-tf_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "lowcomplexity",
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-26/nirs/sub-26_task-lowcomplexity_acq-tf_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "lowcomplexity",
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-27/nirs/sub-27_task-lowcomplexity_acq-tf_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "lowcomplexity",
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-28/nirs/sub-28_task-lowcomplexity_acq-tf_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "lowcomplexity",
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-29/nirs/sub-29_task-lowcomplexity_acq-tf_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "lowcomplexity",
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-3/nirs/sub-3_task-lowcomplexity_acq-tf_nirs.json"
+  },
+  {
+   "SamplingFrequency": 75.0002,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "lowcomplexity",
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-30/nirs/sub-30_task-lowcomplexity_acq-tf_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "lowcomplexity",
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-4/nirs/sub-4_task-lowcomplexity_acq-tf_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "lowcomplexity",
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-5/nirs/sub-5_task-lowcomplexity_acq-tf_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "lowcomplexity",
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-6/nirs/sub-6_task-lowcomplexity_acq-tf_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "lowcomplexity",
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-7/nirs/sub-7_task-lowcomplexity_acq-tf_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "lowcomplexity",
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-8/nirs/sub-8_task-lowcomplexity_acq-tf_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "lowcomplexity",
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/sub-9/nirs/sub-9_task-lowcomplexity_acq-tf_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "restingstate",
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-1/nirs/sub-1_task-restingstate_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "restingstate",
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-10/nirs/sub-10_task-restingstate_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "restingstate",
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-11/nirs/sub-11_task-restingstate_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "restingstate",
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-12/nirs/sub-12_task-restingstate_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "restingstate",
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-13/nirs/sub-13_task-restingstate_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "restingstate",
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-14/nirs/sub-14_task-restingstate_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "restingstate",
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-15/nirs/sub-15_task-restingstate_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "restingstate",
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-16/nirs/sub-16_task-restingstate_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "restingstate",
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-17/nirs/sub-17_task-restingstate_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "restingstate",
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-18/nirs/sub-18_task-restingstate_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "restingstate",
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-19/nirs/sub-19_task-restingstate_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "restingstate",
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-2/nirs/sub-2_task-restingstate_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "restingstate",
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-20/nirs/sub-20_task-restingstate_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "restingstate",
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-21/nirs/sub-21_task-restingstate_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "restingstate",
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-22/nirs/sub-22_task-restingstate_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "restingstate",
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-23/nirs/sub-23_task-restingstate_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "restingstate",
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-24/nirs/sub-24_task-restingstate_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "restingstate",
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-25/nirs/sub-25_task-restingstate_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "restingstate",
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-26/nirs/sub-26_task-restingstate_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "restingstate",
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-27/nirs/sub-27_task-restingstate_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "restingstate",
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-28/nirs/sub-28_task-restingstate_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "restingstate",
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-29/nirs/sub-29_task-restingstate_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "restingstate",
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-3/nirs/sub-3_task-restingstate_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "restingstate",
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-30/nirs/sub-30_task-restingstate_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "restingstate",
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-4/nirs/sub-4_task-restingstate_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "restingstate",
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-5/nirs/sub-5_task-restingstate_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "restingstate",
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-6/nirs/sub-6_task-restingstate_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "restingstate",
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-7/nirs/sub-7_task-restingstate_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "restingstate",
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-8/nirs/sub-8_task-restingstate_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "restingstate",
+   "path": "resting_state.zip!resting_state/bids_compatible/sub-9/nirs/sub-9_task-restingstate_nirs.json"
+  },
+  {
+   "SamplingFrequency": 75.0002,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "td",
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-1/nirs/sub-1_task-td_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "td",
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-10/nirs/sub-10_task-td_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "td",
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-11/nirs/sub-11_task-td_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "td",
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-12/nirs/sub-12_task-td_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "td",
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-13/nirs/sub-13_task-td_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "td",
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-14/nirs/sub-14_task-td_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "td",
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-15/nirs/sub-15_task-td_nirs.json"
+  },
+  {
+   "SamplingFrequency": 75.0002,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "td",
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-16/nirs/sub-16_task-td_nirs.json"
+  },
+  {
+   "SamplingFrequency": 75.0002,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "td",
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-17/nirs/sub-17_task-td_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "td",
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-18/nirs/sub-18_task-td_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "td",
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-19/nirs/sub-19_task-td_nirs.json"
+  },
+  {
+   "SamplingFrequency": 75.0002,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "td",
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-2/nirs/sub-2_task-td_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "td",
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-20/nirs/sub-20_task-td_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "td",
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-21/nirs/sub-21_task-td_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "td",
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-22/nirs/sub-22_task-td_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "td",
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-23/nirs/sub-23_task-td_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "td",
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-24/nirs/sub-24_task-td_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "td",
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-25/nirs/sub-25_task-td_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "td",
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-26/nirs/sub-26_task-td_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "td",
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-27/nirs/sub-27_task-td_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "td",
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-28/nirs/sub-28_task-td_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "td",
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-29/nirs/sub-29_task-td_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "td",
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-3/nirs/sub-3_task-td_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "td",
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-30/nirs/sub-30_task-td_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "td",
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-4/nirs/sub-4_task-td_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "td",
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-5/nirs/sub-5_task-td_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "td",
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-6/nirs/sub-6_task-td_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "td",
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-7/nirs/sub-7_task-td_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "td",
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-8/nirs/sub-8_task-td_nirs.json"
+  },
+  {
+   "SamplingFrequency": 25.0,
+   "NIRSChannelCount": 48,
+   "NIRSSourceOptodeCount": 10,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "td",
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/sub-9/nirs/sub-9_task-td_nirs.json"
+  }
+ ],
+ "participants": [
+  {
+   "n": 30,
+   "ages": [],
+   "groups": {},
+   "path": "low_complexity_task.zip!low_complexity_task/bids_compatible/participants.tsv"
+  },
+  {
+   "n": 30,
+   "ages": [],
+   "groups": {},
+   "path": "low_complexity_task.zip!low_complexity_task/participants.tsv"
+  },
+  {
+   "n": 30,
+   "ages": [],
+   "groups": {},
+   "path": "resting_state.zip!resting_state/bids_compatible/participants.tsv"
+  },
+  {
+   "n": 30,
+   "ages": [],
+   "groups": {},
+   "path": "resting_state.zip!resting_state/participants.tsv"
+  },
+  {
+   "n": 30,
+   "ages": [],
+   "groups": {},
+   "path": "high_complexity_task.zip!high_complexity_task/bids_compatible/participants.tsv"
+  }
+ ],
+ "channels_tsv": [],
+ "events_types": {
+  "[b'Z']": 63,
+  "[b'C']": 36,
+  "[b'R']": 36,
+  "Z": 4
+ },
+ "errors": [],
+ "exts": {
+  "json": 384,
+  "mat": 284,
+  "tsv": 250,
+  "snirf": 90,
+  "md": 6,
+  "yaml": 6,
+  "txt": 2,
+  "csv": 1
+ },
+ "n_files": 4,
+ "bytes": 4842113901,
+ "n_entries": 1023,
+ "bids_dirs": [
+  "nirs"
+ ],
+ "dup_skipped": 62,
+ "kind_counts": {
+  "generic": 405,
+  "readme": 12,
+  "participants": 6,
+  "events": 64,
+  "nirs_json": 90,
+  "snirf": 90
+ },
+ "state": "measured",
+ "seconds": 36.1,
+ "_enrich_note": "fields names_sample/readme and per-recording meta (acquisition metadata) left out; not read by the converter"
+}

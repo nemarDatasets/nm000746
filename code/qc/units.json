@@ -1,0 +1,60 @@
+{
+ "id": "zenodo_22314784",
+ "qc_version": "qc-1",
+ "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/zenodo_22314784/bids",
+ "n_recordings": 90,
+ "n_read": 90,
+ "read_errors": [],
+ "by_type": {
+  "raw": {
+   "recordings": 90,
+   "verdict": "OK",
+   "verdict_counts": {
+    "OK": 90
+   },
+   "reasons": {},
+   "units_channels_tsv": {
+    "n/a": 4320
+   },
+   "units_snirf": {
+    "none": 4320
+   },
+   "median_channel_sd_p50": 0.00343582,
+   "median_channel_sd_range": [
+    0.000513209,
+    0.0372841
+   ],
+   "median_level_p50": 0.0574379,
+   "magnitude_suggests": {},
+   "flag_examples": []
+  }
+ },
+ "sampling": {
+  "sfreq_sidecar": {
+   "75.0002": 7,
+   "25.0": 83
+  },
+  "n_mismatch_gt1pct": 0,
+  "max_rel_err": 0.0,
+  "time_unit": {
+   "s": 90
+  },
+  "n_time_not_increasing": 0,
+  "n_time_gaps": 0,
+  "n_duration_mismatch": 0,
+  "examples": []
+ },
+ "events": {
+  "recordings_with_events_tsv": 64,
+  "events_total": 139,
+  "n_nonnumeric_onset": 0,
+  "n_before_start": 0,
+  "n_after_end": 0,
+  "n_end_after_recording": 0,
+  "recordings_units_suspect": {},
+  "examples_outside": []
+ },
+ "problems": [],
+ "verdict": "OK",
+ "seconds": 9.3
+}
