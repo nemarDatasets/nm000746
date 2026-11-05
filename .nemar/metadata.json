@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Prefrontal fNIRS during haptic virtual assembly training (Macias-Velasquez et al. 2026)",
+  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 30 novice participants performing industrial assembly training in a haptic-enabled virtual environment. Tasks cover three conditions: resting state, low task complexity and high task complexity. Data are raw continuous-wave SNIRF recordings acquired with an Artinis device at 757 and 843 nm, converted to BIDS-NIRS.",
+  "methods_description": "Continuous-wave fNIRS recorded with an Artinis device (wavelengths 757 and 843 nm) over the prefrontal cortex during resting state and low- and high-complexity virtual assembly tasks. Files are raw SNIRF intensity data with a 2-D probe layout and event markers (Z, C, R). Nominal sampling rate is 25 Hz, but 7 recordings are sampled at about 75 Hz.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Macias-Velasquez, Sharon": {
       "orcid": "0000-0002-1201-6320",
@@ -54,6 +59,31 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "prefrontal cortex"
+    },
+    {
+      "term": "haptic virtual assembly"
+    },
+    {
+      "term": "functional connectivity"
+    },
+    {
+      "term": "task complexity"
+    },
+    {
+      "term": "training"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.22314785",
@@ -71,47 +101,25 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "1.73 GB (91 files)"
+    "6.24 GB (95 files)"
   ],
   "formats": [
+    ".csv",
     ".json",
+    ".md",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt",
+    ".zip"
   ],
-  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 30 novice participants performing haptic-enabled virtual industrial assembly training at three task conditions: resting state, low complexity and high complexity. The data are provided as raw continuous-wave SNIRF recordings (757 and 843 nm) acquired with an Artinis device, organised in BIDS-NIRS. The dataset supports analyses of prefrontal activation and functional connectivity as a function of task complexity.",
-  "methods_description": "Continuous-wave fNIRS was recorded with an Artinis device at two wavelengths (757 and 843 nm) over the prefrontal cortex while 30 novice participants performed resting-state, low-complexity and high-complexity virtual assembly tasks with haptic feedback. Most recordings were sampled at 25 Hz, although seven were sampled at about 75 Hz. Optode layouts are 2D only. The recordings were converted to BIDS-NIRS without filtering or resampling.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
-    },
-    {
-      "term": "functional connectivity"
-    },
-    {
-      "term": "haptic virtual assembly training"
-    },
-    {
-      "term": "task complexity"
-    }
-  ],
-  "source_hash": "923dfa3d6abeed1fdde67be863f7746f33f9d414084d2351eb7c735cd56c001e"
+  "source_hash": "165bdcbd246b654a83ae32d7ceaeb06f3381fb7ff2d6dbdc57d364fdb89ae661"
 }
