@@ -1,0 +1,117 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Macias-Velasquez, Sharon": {
+      "orcid": "0000-0002-1201-6320",
+      "affiliations": [
+        {
+          "name": "Faculty of Engineering, Universidad Autónoma de San Luis Potosí, Av. Manuel Nava No. 8, Zona Universitaria, 78290, San Luis Potosí, S.L.P., México"
+        }
+      ]
+    },
+    "Guevara, Edgar": {
+      "orcid": "0000-0002-2313-2810",
+      "affiliations": [
+        {
+          "name": "Faculty of Science, Universidad Autónoma de San Luis Potosí, San Luis Potosí, S.L.P., México"
+        },
+        {
+          "name": "Coordination for Innovation and Application of Science and Technology (CIACYT), Universidad Autónoma de San Luis Potosí, San Luis Potosí, S.L.P., México"
+        }
+      ]
+    },
+    "Medellín-Castillo, Hugo I.": {
+      "orcid": "0000-0002-2827-9547",
+      "affiliations": [
+        {
+          "name": "Faculty of Engineering, Universidad Autónoma de San Luis Potosí, Av. Manuel Nava No. 8, Zona Universitaria, 78290, San Luis Potosí, S.L.P., México"
+        }
+      ]
+    },
+    "Torres-Galván, Juan Carlos": {
+      "orcid": "0000-0002-6118-8049",
+      "affiliations": [
+        {
+          "name": "Faculty of Science, Universidad Autónoma de San Luis Potosí, San Luis Potosí, S.L.P., México"
+        }
+      ]
+    },
+    "Amaral-Navarro, Andrea Celeste": {
+      "orcid": "0009-0008-9242-9192",
+      "affiliations": [
+        {
+          "name": "Faculty of Science, Universidad Autónoma de San Luis Potosí, San Luis Potosí, S.L.P., México"
+        }
+      ]
+    },
+    "Portillo, Erick": {
+      "orcid": "0000-0001-8874-2954",
+      "affiliations": [
+        {
+          "name": "Coordination for Innovation and Application of Science and Technology (CIACYT), Universidad Autónoma de San Luis Potosí, San Luis Potosí, S.L.P., México"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.22314785",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000746",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000746",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "1.73 GB (91 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 30 novice participants performing haptic-enabled virtual industrial assembly training at three task conditions: resting state, low complexity and high complexity. The data are provided as raw continuous-wave SNIRF recordings (757 and 843 nm) acquired with an Artinis device, organised in BIDS-NIRS. The dataset supports analyses of prefrontal activation and functional connectivity as a function of task complexity.",
+  "methods_description": "Continuous-wave fNIRS was recorded with an Artinis device at two wavelengths (757 and 843 nm) over the prefrontal cortex while 30 novice participants performed resting-state, low-complexity and high-complexity virtual assembly tasks with haptic feedback. Most recordings were sampled at 25 Hz, although seven were sampled at about 75 Hz. Optode layouts are 2D only. The recordings were converted to BIDS-NIRS without filtering or resampling.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+    },
+    {
+      "term": "functional connectivity"
+    },
+    {
+      "term": "haptic virtual assembly training"
+    },
+    {
+      "term": "task complexity"
+    }
+  ],
+  "source_hash": "923dfa3d6abeed1fdde67be863f7746f33f9d414084d2351eb7c735cd56c001e"
+}
