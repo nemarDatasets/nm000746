@@ -1,5 +1,5 @@
 {
-  "Name": "Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity",
+  "Name": "Prefrontal fNIRS during haptic virtual assembly training (Macias-Velasquez et al. 2026)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",

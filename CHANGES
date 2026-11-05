@@ -1,3 +1,9 @@
+1.0.2
+  - sourcedata/zenodo_22314784/: 3 original files added that the first privacy screen had left out by a false positive of its rules (no participant identifier: e.g. developer contacts in code or embedded help text, table column headers, non-EDF .edf files; rules corrected); MANIFEST.tsv, EXCLUDED.tsv and sourcedata/README updated (4 files, 0 left out).
+  - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
+  - Name changed to "Prefrontal fNIRS during haptic virtual assembly training (Macias-Velasquez et al. 2026)" (was "Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity").
+  - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
+
 1.0.1
   - sourcedata/ added: the original release files exactly as downloaded (1 files, 485 bytes; 3 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot 911207ec88, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
