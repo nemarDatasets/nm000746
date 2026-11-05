@@ -1,0 +1,9 @@
+{
+  "TaskName": "highcomplexity",
+  "SamplingFrequency": 25.0,
+  "NIRSChannelCount": 48,
+  "NIRSSourceOptodeCount": 10,
+  "NIRSDetectorOptodeCount": 8,
+  "RecordingDuration": 1162.48,
+  "RecordingType": "continuous"
+}

@@ -1,0 +1,60 @@
+# Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity OVERVIEWRaw and Homer3-processed functional near-infrared spectroscopy (fNIRS) recordings from 30 novice participants who performed industrial assembly tasks of [...]
+
+## Source
+
+- Repository: zenodo (zenodo:22314784)
+- Dataset DOI: https://doi.org/10.5281/zenodo.22314785
+- URL: https://zenodo.org/doi/10.5281/zenodo.22314784
+- Creators (repository metadata): Macias-Velasquez, Sharon; Guevara, Edgar; Medellín-Castillo, Hugo I.; Torres-Galván, Juan Carlos; Amaral-Navarro, Andrea Celeste; Portillo, Erick
+- Publication year: 2026
+- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+
+## Contents of this copy
+
+- Recordings converted: 90 of 90 selected (snirf files in the release); subjects: 30; total duration: 28.641 h.
+- fNIRS recording files found by the census, by format: {'snirf': 90}. Only the snirf files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'mat': 284, 'yaml': 6, 'csv': 1}. They stay available from the source repository.
+- Homer3-processed derivatives (derivatives/homer: per-subject and group .mat files), the depositors' BIDS-tool staging logs (_staging) and the per-task README files are not included. The session videos mentioned in the release README are not part of the release.
+- Tasks (BIDS task labels): highcomplexity, lowcomplexity, restingstate.
+- Device (census): Artinis.
+- Wavelengths (census, nm): 757; 843.
+- Signal type (census): raw CW intensity (SNIRF dataType 1).
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 4320}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 30 converted subjects. Columns original_id, age, sex, handedness come from the source participants.tsv or the recording file headers (30 subjects).
+- Census value, sex split: 9 F / 21 M (source: metadata/paper text).
+
+## Conversion
+
+- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 90 of 90 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+
+## Optode positions
+
+- The source files store a flat 2-D probe layout (z = 0 or 2-D arrays only). optodes.tsv gives x, y of that layout with z n/a; these are layout coordinates, not anatomical positions.
+- Census position class: (c) 2D layout only.
+
+## Events
+
+- 139 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- For 64 runs the source BIDS events.tsv was copied as is (it is the curated event list).
+- Events are copied from the depositors' events.tsv files; several write the marker name as a Python byte string ([b'Z'] is the marker Z of the SNIRF stim group). The meaning of the markers Z, C and R is not stated in the release. In sub-02 task-highcomplexity the source lists each marker twice (two identical stim groups).
+- Condition labels found by the census: Z; [b'Z']; [b'C']; [b'R']; C; R.
+
+## Known gaps
+
+- no associated paper identified.
+- The census paper search proposed doi:10.31219/osf.io/6y2ze by title similarity only; it is not related to this dataset. No associated paper is identified..
+- 7 recordings (sub-01 high and low, sub-02 high and low, sub-16 high, sub-17 high, sub-30 low) are sampled at 75.0002 Hz; the release README states 25 Hz, which holds for the other 83..
+

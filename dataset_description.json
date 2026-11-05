@@ -1,0 +1,33 @@
+{
+  "Name": "Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Macias-Velasquez, Sharon",
+    "Guevara, Edgar",
+    "Medellín-Castillo, Hugo I.",
+    "Torres-Galván, Juan Carlos",
+    "Amaral-Navarro, Andrea Celeste",
+    "Portillo, Erick"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5281/zenodo.22314785",
+    "https://zenodo.org/doi/10.5281/zenodo.22314784"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "911207ec88",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.5281/zenodo.22314785",
+      "URL": "https://zenodo.org/doi/10.5281/zenodo.22314784"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets)."
+}
