@@ -5,5 +5,7 @@
   "NIRSSourceOptodeCount": 10,
   "NIRSDetectorOptodeCount": 8,
   "RecordingDuration": 427.36,
-  "RecordingType": "continuous"
+  "RecordingType": "continuous",
+  "Manufacturer": "Artinis",
+  "ManufacturersModelName": "Brite MKII"
 }

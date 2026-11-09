@@ -1,0 +1,319 @@
+{
+ "nm": "nm000746",
+ "written_utc": "2026-11-08T16:58:21Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000746",
+  "branch": "main",
+  "sha": "28d2362bcb17b27333e6123d430f9af91af566b5",
+  "commit_date": "2026-11-05T17:26:52+00:00",
+  "commit_subject": "Update NEMAR metadata (pipeline: validated) [skip ci]",
+  "cloned_utc": "2026-11-08T15:40:08Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 9,
+  "doi": "10.5281/zenodo.22314785",
+  "title": "Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity",
+  "source_kind": "repository record (DataCite / repository API)",
+  "source_url": "https://api.datacite.org/dois/10.5281%2Fzenodo.22314785",
+  "indexed_text": "text/nm000746__9.txt",
+  "kind": "repository-record",
+  "first_author": "Macias-Velasquez, Sharon",
+  "year": 2026,
+  "licence_of_this_copy": "https://creativecommons.org/licenses/by/4.0/legalcode",
+  "plain_text": "text/nm000746.txt",
+  "meta": "text/nm000746.meta.json"
+ },
+ "association": {
+  "verdict": "no-paper",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "Zenodo dataset record with a full methods description (no article text fetched)",
+    "deposit": "ReferencesAndLinks https://doi.org/10.5281/zenodo.22314785",
+    "quote": "Raw and Homer3-processed functional near-infrared spectroscopy (fNIRS) recordings from 30 novice participants who performed industrial assembly tasks of graded complexity",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.22314785 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.22314785; record > description (Abstract), paragraph 5 of text/nm000746__9.txt]"
+   },
+   {
+    "what": "N",
+    "paper": "30 mechanical engineering students",
+    "deposit": "30 sub-* folders; participants.tsv with age, sex, handedness"
+   },
+   {
+    "what": "task",
+    "paper": "resting state, low- and high-complexity haptic virtual assembly",
+    "deposit": "deposit name: haptic virtual assembly training"
+   },
+   {
+    "what": "device",
+    "paper": "Artinis Brite MKII, 10 sources (757/843 nm), 8 detectors, 25 Hz, 22 long + 2 short channels",
+    "deposit": "Artinis Brite layout (flat 2-D positions)"
+   },
+   {
+    "what": "authors",
+    "paper": "Macias-Velasquez S, Guevara E, et al.",
+    "deposit": "same six authors"
+   }
+  ],
+  "note": "facts from the repository record only"
+ },
+ "fields": [
+  {
+   "fact": "device.make",
+   "deposit": null,
+   "paper": {
+    "value": "Artinis",
+    "quote": "Portable Brite MKII system (Artinis Medical Systems B.V., Elst, the Netherlands); ten dual-wavelength sources (757 and 843 nm) and eight detectors; sampling rate 25 Hz.",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.22314785 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.22314785; record > description (Abstract), paragraph 7 of text/nm000746__9.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "device.model",
+   "deposit": null,
+   "paper": {
+    "value": "Brite MKII",
+    "quote": "Portable Brite MKII system (Artinis Medical Systems B.V., Elst, the Netherlands)",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.22314785 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.22314785; record > description (Abstract), paragraph 7 of text/nm000746__9.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "device.wavelengths_nm",
+   "deposit": {
+    "value": [
+     757,
+     843
+    ],
+    "file": "sub-01/nirs/sub-01_task-highcomplexity_channels.tsv (wavelength_nominal column)"
+   },
+   "paper": {
+    "value": [
+     757,
+     843
+    ],
+    "quote": "ten dual-wavelength sources (757 and 843 nm) and eight detectors; sampling rate 25 Hz",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.22314785 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.22314785; record > description (Abstract), paragraph 7 of text/nm000746__9.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "device.sampling_rate_hz",
+   "deposit": {
+    "value": [
+     25.0,
+     75.0002
+    ],
+    "file": "sub-01/nirs/sub-01_task-highcomplexity_nirs.json (SamplingFrequency; 2 distinct value(s) over 90 sidecars)"
+   },
+   "paper": {
+    "value": 25,
+    "quote": "ten dual-wavelength sources (757 and 843 nm) and eight detectors; sampling rate 25 Hz",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.22314785 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.22314785; record > description (Abstract), paragraph 7 of text/nm000746__9.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "device.short_separation",
+   "deposit": null,
+   "paper": {
+    "value": "yes",
+    "quote": "and 2 short channels (1.5 cm) for superficial signal regression",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.22314785 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.22314785; record > description (Abstract), paragraph 7 of text/nm000746__9.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "device.n_short",
+   "deposit": null,
+   "paper": {
+    "value": 2,
+    "quote": "and 2 short channels (1.5 cm) for superficial signal regression",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.22314785 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.22314785; record > description (Abstract), paragraph 7 of text/nm000746__9.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "device.short_distance_mm",
+   "deposit": null,
+   "paper": {
+    "value": 15,
+    "quote": "and 2 short channels (1.5 cm) for superficial signal regression",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.22314785 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.22314785; record > description (Abstract), paragraph 7 of text/nm000746__9.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.n_sources",
+   "deposit": {
+    "value": 10,
+    "file": "sub-01/nirs/sub-01_task-highcomplexity_nirs.json (NIRSSourceOptodeCount; 1 distinct value(s) over 90 sidecars)"
+   },
+   "paper": {
+    "value": 10,
+    "quote": "ten dual-wavelength sources (757 and 843 nm) and eight detectors; sampling rate 25 Hz",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.22314785 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.22314785; record > description (Abstract), paragraph 7 of text/nm000746__9.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.n_detectors",
+   "deposit": {
+    "value": 8,
+    "file": "sub-01/nirs/sub-01_task-highcomplexity_nirs.json (NIRSDetectorOptodeCount; 1 distinct value(s) over 90 sidecars)"
+   },
+   "paper": {
+    "value": 8,
+    "quote": "ten dual-wavelength sources (757 and 843 nm) and eight detectors; sampling rate 25 Hz",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.22314785 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.22314785; record > description (Abstract), paragraph 7 of text/nm000746__9.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.n_channels",
+   "deposit": {
+    "value": 24,
+    "file": "sub-01/nirs/sub-01_task-highcomplexity_channels.tsv and the other *_channels.tsv (distinct source-detector pairs per file)"
+   },
+   "paper": {
+    "value": 22,
+    "quote": "The montage yields 22 long channels (3 cm source-detector separation) covering the prefrontal cortex and 2 short channels (1.5 cm)",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.22314785 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.22314785; record > description (Abstract), paragraph 7 of text/nm000746__9.txt]"
+   },
+   "verdict": "disagree",
+   "note": "22 long + 2 short"
+  },
+  {
+   "fact": "placement.sd_distance_mm",
+   "deposit": null,
+   "paper": {
+    "value": [
+     30,
+     15
+    ],
+    "quote": "The montage yields 22 long channels (3 cm source-detector separation) covering the prefrontal cortex and 2 short channels (1.5 cm)",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.22314785 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.22314785; record > description (Abstract), paragraph 7 of text/nm000746__9.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.regions",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "prefrontal cortex"
+    ],
+    "quote": "The montage yields 22 long channels (3 cm source-detector separation) covering the prefrontal cortex",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.22314785 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.22314785; record > description (Abstract), paragraph 7 of text/nm000746__9.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.n",
+   "deposit": {
+    "value": 30,
+    "file": "sub-* folders (30); participants.tsv rows 30"
+   },
+   "paper": {
+    "value": 30,
+    "quote": "Thirty final-semester mechanical engineering students (21 men, 9 women; mean age 21.93 years, s = 1.79)",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.22314785 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.22314785; record > description (Abstract), paragraph 6 of text/nm000746__9.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "participants.age_mean",
+   "deposit": {
+    "value": 21.933,
+    "file": "participants.tsv column age (aggregate of 30 values)"
+   },
+   "paper": {
+    "value": 21.93,
+    "quote": "Thirty final-semester mechanical engineering students (21 men, 9 women; mean age 21.93 years, s = 1.79)",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.22314785 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.22314785; record > description (Abstract), paragraph 6 of text/nm000746__9.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "participants.age_sd",
+   "deposit": {
+    "value": 1.799,
+    "file": "participants.tsv column age (aggregate)"
+   },
+   "paper": {
+    "value": 1.79,
+    "quote": "Thirty final-semester mechanical engineering students (21 men, 9 women; mean age 21.93 years, s = 1.79)",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.22314785 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.22314785; record > description (Abstract), paragraph 6 of text/nm000746__9.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "participants.age_unit",
+   "deposit": {
+    "value": "year",
+    "file": "participants.json age Units"
+   },
+   "paper": {
+    "value": "years",
+    "quote": "mean age 21.93 years, s = 1.79",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.22314785 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.22314785; record > description (Abstract), paragraph 6 of text/nm000746__9.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "participants.population",
+   "deposit": null,
+   "paper": {
+    "value": "adults",
+    "quote": "Thirty final-semester mechanical engineering students (21 men, 9 women; mean age 21.93 years, s = 1.79)",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.22314785 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.22314785; record > description (Abstract), paragraph 6 of text/nm000746__9.txt]"
+   },
+   "verdict": "fill"
+  }
+ ],
+ "ethics": {
+  "committee": null,
+  "protocol_number": null,
+  "consent": {
+   "value": "electronic informed consent before participation",
+   "quote": "Electronic informed consent was obtained before participation and data were handled anonymously.",
+   "location": "record > description (Abstract)",
+   "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.22314785 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.22314785; record > description (Abstract), paragraph 18 of text/nm000746__9.txt]"
+  }
+ },
+ "name_check": {
+  "name": "Prefrontal fNIRS during haptic virtual assembly training (Macias-Velasquez et al. 2026)",
+  "mismatches": [],
+  "note": "no paper matched; name not checked automatically"
+ },
+ "_paperenrich": {
+  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [],
+  "copy_licence": "CC-BY",
+  "quotes": "as matched",
+  "NIRSPlacementScheme_rule": {
+   "class": "none",
+   "why": "no placement facts"
+  },
+  "cap_rule": "no holder fact"
+ }
+}

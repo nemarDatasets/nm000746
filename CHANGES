@@ -1,3 +1,9 @@
+1.0.3
+  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 28d2362bcb17; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
+  - sourcedata/paper/ added: 10.5281_zenodo.22314785.txt, LICENSE.txt (CC-BY).
+  - *_nirs.json: Manufacturer, ManufacturersModelName added to 90 sidecar files (descriptive fields stated by the repository record); no value from the data changed.
+  - README Known issues: 1 disagreement(s) between the repository record and the data recorded; the data were kept.
+
 1.0.2
   - sourcedata/zenodo_22314784/: 3 original files added that the first privacy screen had left out by a false positive of its rules (no participant identifier: e.g. developer contacts in code or embedded help text, table column headers, non-EDF .edf files; rules corrected); MANIFEST.tsv, EXCLUDED.tsv and sourcedata/README updated (4 files, 0 left out).
   - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
