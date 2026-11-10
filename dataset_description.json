@@ -29,5 +29,8 @@
       "URL": "https://zenodo.org/doi/10.5281/zenodo.22314784"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets)."
+  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
+  "Funding": [
+    "SECIHTI"
+  ]
 }
