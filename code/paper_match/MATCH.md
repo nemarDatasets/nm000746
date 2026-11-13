@@ -2,7 +2,7 @@
 
 - Repository record: Macias-Velasquez, Sharon (first author) (2026). Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity. https://doi.org/10.5281/zenodo.22314785
 - Association: no-paper (data statement: Zenodo dataset record with a full methods description (no article text fetched) / deposit ReferencesAndLinks https://doi.org/10.5281/zenodo.2231 [...]; N: 30 mechanical engineering students / deposit 30 sub-* folders; participants.tsv with age, sex, handedness; task: resting state, low- and high-complexity haptic virtual assembly / deposit deposit name: haptic virtual assembly training; device: Artinis Brite MKII, 10 sources (757/843 nm), 8 detectors, 25 Hz, 22 long + 2 short channels / deposit Artinis Brite layout (flat 2-D positions); authors: Macias-Velasquez S, Guevara E, et al. / deposit same six authors).
-- Match made by the facts lane against commit 28d2362bcb17b27333e6123d430f9af91af566b5; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit 28d2362bcb17 of this dataset.
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
