@@ -32,5 +32,6 @@
   "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
   "Funding": [
     "SECIHTI"
-  ]
+  ],
+  "Version": "1.0.11"
 }
