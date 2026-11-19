@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Prefrontal fNIRS during rest and haptic virtual assembly training in engineering students (Macias-Velasquez et al. 2026)",
-  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 30 novice mechanical engineering students at rest and during haptic-enabled virtual assembly training at low and high task complexity. Data were acquired with an Artinis Brite MKII system (757/843 nm, 10 sources, 8 detectors, including 2 short-separation channels) and are provided as raw continuous-wave SNIRF files converted to BIDS-NIRS. The dataset supports studies of prefrontal activation and functional connectivity during industrial assembly training.",
-  "methods_description": "Continuous-wave fNIRS was recorded over the prefrontal cortex with an Artinis Brite MKII (10 sources, 8 detectors, 757 and 843 nm, 25 Hz nominal sampling, long and short-separation channels). Participants completed a resting-state recording and low- and high-complexity haptic virtual assembly tasks. Electronic informed consent was obtained and data were handled anonymously.",
+  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 30 novice mechanical engineering students at rest and during haptic-enabled virtual assembly training at low and high task complexity. Data were acquired with an Artinis Brite MKII system (757/843 nm) and converted to BIDS-NIRS in SNIRF format. The release supports study of prefrontal activation and functional connectivity during industrial assembly training.",
+  "methods_description": "Continuous-wave fNIRS was recorded over the prefrontal cortex with an Artinis Brite MKII (10 sources, 8 detectors, 22 long and 2 short-separation channels, nominal 25 Hz). Participants completed a resting-state task and low- and high-complexity haptic virtual assembly tasks. Event markers are stored in the SNIRF stimulus groups.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -64,21 +64,19 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "prefrontal cortex"
     },
     {
       "term": "functional connectivity"
     },
     {
-      "term": "haptic virtual assembly"
+      "term": "virtual reality"
     },
     {
-      "term": "task complexity"
+      "term": "haptic feedback"
+    },
+    {
+      "term": "assembly training"
     },
     {
       "term": "resting state"
@@ -131,5 +129,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "d2302cda843f917cd80af88686a14f17653b2faf75cbe0734f11e56b49e4b8e2"
+  "source_hash": "212c55af20db7aa684c7fef5f5b2eff2139ebaa4c56dce329bbbf26e6cae0287"
 }
