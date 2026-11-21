@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Prefrontal fNIRS during rest and haptic virtual assembly training in engineering students (Macias-Velasquez et al. 2026)",
-  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 30 novice mechanical engineering students at rest and during haptic-enabled virtual assembly training at low and high task complexity. Data were acquired with an Artinis Brite MKII system (757/843 nm) and converted to BIDS-NIRS in SNIRF format. The release supports study of prefrontal activation and functional connectivity during industrial assembly training.",
-  "methods_description": "Continuous-wave fNIRS was recorded over the prefrontal cortex with an Artinis Brite MKII (10 sources, 8 detectors, 22 long and 2 short-separation channels, nominal 25 Hz). Participants completed a resting-state task and low- and high-complexity haptic virtual assembly tasks. Event markers are stored in the SNIRF stimulus groups.",
+  "title": "Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity",
+  "description": "Raw prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 30 novice mechanical engineering students at rest and while performing haptic-enabled virtual assembly training tasks at low and high complexity. Data were acquired with an Artinis Brite MKII system (757/843 nm, 10 sources, 8 detectors, including short-separation channels) and are provided in BIDS-NIRS/SNIRF format. The dataset supports analysis of prefrontal activation and functional connectivity as a function of task complexity.",
+  "methods_description": "Continuous-wave fNIRS was recorded over the prefrontal cortex with an Artinis Brite MKII (10 sources, 8 detectors, 22 long and 2 short channels, wavelengths 757 and 843 nm, nominal 25 Hz sampling). Participants completed a resting-state run and low- and high-complexity haptic virtual assembly tasks, with electronic informed consent.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -64,10 +64,12 @@
       "term": "fNIRS"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "functional connectivity"
     },
     {
-      "term": "functional connectivity"
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
       "term": "virtual reality"
@@ -79,7 +81,7 @@
       "term": "assembly training"
     },
     {
-      "term": "resting state"
+      "term": "task complexity"
     }
   ],
   "related_identifiers": [
@@ -127,7 +129,8 @@
     ".snirf",
     ".tsv",
     ".txt",
+    ".yml",
     ".zip"
   ],
-  "source_hash": "212c55af20db7aa684c7fef5f5b2eff2139ebaa4c56dce329bbbf26e6cae0287"
+  "source_hash": "0e151a704fb4989a64b59a12b0fb786842b2998fb86641a24c3997fa2177e396"
 }
