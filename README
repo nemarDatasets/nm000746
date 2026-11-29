@@ -1,4 +1,6 @@
-# Prefrontal fNIRS during rest and haptic virtual assembly training in engineering students (Macias-Velasquez et al. 2026)
+# Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity
+
+In short: Prefrontal fNIRS during rest and haptic virtual assembly training in engineering students (Macias-Velasquez et al. 2026).
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
