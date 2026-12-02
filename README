@@ -8,6 +8,11 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity OVERVIEWRaw and Homer3-processed functional near-infrared spectroscopy (fNIRS) recordings from 30 novice participants who performed industrial assembly tasks of [...]
 
+
+## Citation and contact
+
+Macias-Velasquez, Sharon, Guevara, Edgar, Medellín-Castillo, Hugo I., Torres-Galván, Juan Carlos, Amaral-Navarro, Andrea Celeste, Portillo, Erick. "Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity". https://zenodo.org/doi/10.5281/zenodo.22314784. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: zenodo (zenodo:22314784)
@@ -16,6 +21,17 @@ Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual 
 - Creators (repository metadata): Macias-Velasquez, Sharon; Guevara, Edgar; Medellín-Castillo, Hugo I.; Torres-Galván, Juan Carlos; Amaral-Navarro, Andrea Celeste; Portillo, Erick
 - Publication year: 2026
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Comité de Ética en Investigación Hospital central 'Dr. Ignacio Morones Prieto' (24-CEI-001-20160427).
+
+
+## At a glance
+
+- 30 participant(s); 90 SNIRF recording(s); task(s): highcomplexity, lowcomplexity, restingstate; device (sidecar): Artinis Brite MKII; sampling 75.0002 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 

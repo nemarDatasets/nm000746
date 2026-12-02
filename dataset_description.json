@@ -25,15 +25,15 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.5281/zenodo.22314785",
+      "DOI": "10.5281/zenodo.22314785",
       "URL": "https://zenodo.org/doi/10.5281/zenodo.22314784"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
+  "HowToAcknowledge": "Please cite Macias-Velasquez, Sharon, Guevara, Edgar, Medellín-Castillo, Hugo I., Torres-Galván, Juan Carlos, Amaral-Navarro, Andrea Celeste, Portillo, Erick. \"Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity\". https://zenodo.org/doi/10.5281/zenodo.22314784, and this NEMAR deposit.",
   "Funding": [
     "SECIHTI"
   ],
-  "Version": "1.0.14",
+  "Version": "1.0.15",
   "EthicsApprovals": [
     "Comité de Ética en Investigación Hospital central 'Dr. Ignacio Morones Prieto' (24-CEI-001-20160427)"
   ]
