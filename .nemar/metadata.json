@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity",
-  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 30 novice mechanical engineering students at rest and during haptic-enabled virtual assembly training at low and high task complexity. Data were acquired with an Artinis Brite MKII system (757/843 nm) and are provided as BIDS-NIRS SNIRF files, supporting analysis of prefrontal activation and functional connectivity during training.",
-  "methods_description": "Continuous-wave fNIRS was recorded over the prefrontal cortex with an Artinis Brite MKII (10 sources, 8 detectors, 22 long and 2 short channels, 757 and 843 nm) during resting state and low- and high-complexity haptic virtual assembly tasks. Raw SNIRF files were converted to BIDS without filtering or resampling.",
+  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 30 novice mechanical engineering students at rest and during haptic-enabled virtual assembly training at low and high task complexity. The data were acquired with an Artinis Brite MKII system (757 and 843 nm) and are provided in BIDS-NIRS format as SNIRF files. The dataset supports analysis of prefrontal activation and functional connectivity during training.",
+  "methods_description": "Continuous-wave fNIRS was recorded over the prefrontal cortex with an Artinis Brite MKII (10 sources, 8 detectors, 22 long and 2 short channels; wavelengths 757 and 843 nm) during resting state and low- and high-complexity haptic virtual assembly tasks. Raw SNIRF files were converted to BIDS without filtering, resampling or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -73,7 +73,7 @@
       "term": "virtual assembly training"
     },
     {
-      "term": "haptics"
+      "term": "haptic feedback"
     },
     {
       "term": "task complexity"
@@ -112,7 +112,7 @@
     "nirs"
   ],
   "sizes": [
-    "6.24 GB (95 files)"
+    "7.97 GB (185 files)"
   ],
   "formats": [
     ".csv",
@@ -123,8 +123,7 @@
     ".snirf",
     ".tsv",
     ".txt",
-    ".yml",
-    ".zip"
+    ".yml"
   ],
-  "source_hash": "13d1cc80658306875e20bde10baa9b509397440d36121eedfde8ddcf5473a4b6"
+  "source_hash": "90c18211f0492bca6418fd40bf7f40faade89b82fb8944e30bc9c5ba165db0f1"
 }
