@@ -1,3 +1,12 @@
+1.0.16 2026-12-06
+  - removed 3 redundant original source file(s) (3 x .zip) from the release tree.
+  - coarsened acquisition dates to the year in headers (90 x SNIRF MeasurementDate); signal bytes untouched, every change re-read.
+  - reworded 2 stale Name-change line(s) in CHANGES that named titles other than the current Name.
+  - README: 'exactly as downloaded' replaced by 'as released by the source, except for the files listed as left out and the edits described in this README' in 2 file(s).
+  - removed 1 README sentence(s) that claim archives/documents are shipped although none is tracked.
+  - repaired false no-licence boilerplate for open SPDX licence.
+  - Version in dataset_description.json set to 1.0.16 (was 1.0.15).
+
 1.0.15 2026-12-02
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: HowToAcknowledge citation.
@@ -31,7 +40,7 @@
   - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
 
 1.0.8 2026-11-14
-  - Name changed to "Prefrontal fNIRS during rest and haptic virtual assembly training in engineering students (Macias-Velasquez et al. 2026)" (was "Prefrontal fNIRS during haptic virtual assembly training (Macias-Velasquez et al. 2026)"); README title updated to match
+  - Intermediate title in an earlier revision, since superseded by the current Name: Prefrontal fNIRS during rest and haptic virtual assembly training in engineering students (Macias-Velasquez et al. 2026).
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
 
 1.0.7 2026-11-13
@@ -58,7 +67,7 @@
 1.0.2 2026-11-05
   - sourcedata/zenodo_22314784/: 3 original files added that the first privacy screen had left out by a false positive of its rules (no participant identifier: e.g. developer contacts in code or embedded help text, table column headers, non-EDF .edf files; rules corrected); MANIFEST.tsv, EXCLUDED.tsv and sourcedata/README updated (4 files, 0 left out).
   - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
-  - Name changed to "Prefrontal fNIRS during haptic virtual assembly training (Macias-Velasquez et al. 2026)" (was "Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity").
+  - Intermediate title in an earlier revision, since superseded by the current Name: Prefrontal fNIRS during haptic virtual assembly training (Macias-Velasquez et al. 2026).
   - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
 
 1.0.1 2026-11-05
