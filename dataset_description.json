@@ -13,7 +13,7 @@
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.5281/zenodo.22314785",
-    "https://zenodo.org/doi/10.5281/zenodo.22314784"
+    "https://zenodo.org/records/22314785"
   ],
   "GeneratedBy": [
     {
@@ -26,15 +26,16 @@
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.22314785",
-      "URL": "https://zenodo.org/doi/10.5281/zenodo.22314784"
+      "URL": "https://zenodo.org/records/22314785",
+      "Version": "1.0.0"
     }
   ],
-  "HowToAcknowledge": "Please cite Macias-Velasquez, Sharon, Guevara, Edgar, Medellín-Castillo, Hugo I., Torres-Galván, Juan Carlos, Amaral-Navarro, Andrea Celeste, Portillo, Erick. \"Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity\". https://zenodo.org/doi/10.5281/zenodo.22314784, and this NEMAR deposit.",
+  "HowToAcknowledge": "Please cite Macias-Velasquez, S., Guevara, E., Medellín-Castillo, H. I., Torres-Galván, J. C., Amaral-Navarro, A. C., & Portillo, E. (2026). \"Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity\" (Zenodo Version 1.0.0, https://doi.org/10.5281/zenodo.22314785).",
   "Funding": [
     "SECIHTI"
   ],
-  "Version": "1.0.16",
+  "Version": "1.0.17",
   "EthicsApprovals": [
-    "Comité de Ética en Investigación Hospital central 'Dr. Ignacio Morones Prieto' (24-CEI-001-20160427)"
+    "the IRB is called \"Comité de Ética en Investigación Hospital central 'Dr. Ignacio Morones Prieto' \" With the number 24-CEI-001-20160427."
   ]
 }

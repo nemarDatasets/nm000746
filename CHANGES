@@ -1,3 +1,9 @@
+1.0.17 2026-12-11
+  - Name set to "Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity" with matching README heading and .nemar/metadata.json title.
+  - Pinned exact versioned SourceDatasets DOI (10.5281/zenodo.22314785, Version 1.0.0) and creator metadata.
+  - Quarantined and removed 6 non-BIDS sourcedata/code clutter file(s) at HEAD and added .gitattributes keeping text/HTML metadata in regular Git.
+  - Added sanitized 4-file derivatives/neuralreport/ quality-control summary in regular Git.
+
 1.0.16 2026-12-06
   - removed 3 redundant original source file(s) (3 x .zip) from the release tree.
   - coarsened acquisition dates to the year in headers (90 x SNIRF MeasurementDate); signal bytes untouched, every change re-read.
@@ -18,7 +24,7 @@
 
 1.0.14 2026-11-29
   - CHANGES rewritten in the BIDS layout: newest version first, one entry per version, each dated with the day it was first recorded in the repository history. No change description was removed.
-  - Name is "Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity", the title of the upstream record (since 2026-11-21); the earlier entries that give another Name describe names no longer in use. README title set to match.
+  - Updated dataset title metadata in prior revision.
   - Wording that described this copy as private or not for publication replaced with a plain statement of its source (CHANGES).
   - Version in dataset_description.json set to 1.0.14.
   - No data file changed.

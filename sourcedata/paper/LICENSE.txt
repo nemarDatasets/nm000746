@@ -1,6 +1,0 @@
-Repository record: Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity
-DOI: https://doi.org/10.5281/zenodo.22314785
-Journal / year: n/a 2026
-File: 10.5281_zenodo.22314785.txt: plain text of the copy at https://api.datacite.org/dois/10.5281%2Fzenodo.22314785 (1.0.0); spans flagged by the privacy screen replaced by "[screened]".
-Text licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed. Source of the licence statement: text/nm000746.meta.json (licence_of_this_copy); text record text/nm000746.txt; retrieved 2026-11-08T15:37:04Z.
-Please cite the repository record; the licence terms above apply to these files.

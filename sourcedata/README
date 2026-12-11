@@ -1,22 +1,9 @@
-# sourcedata of this NEMAR copy
+# Source provenance
 
-## zenodo_22314784/: the original release, as released by the source, except for the files listed as left out and the edits described in this README
+- Source title: Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity
+- Source DOI: https://doi.org/10.5281/zenodo.22314785 (Version `1.0.0`)
+- Source URL: https://zenodo.org/records/22314785
+- Creators (repository metadata): Macias-Velasquez, Sharon; Guevara, Edgar; Medellín-Castillo, Hugo I.; Torres-Galván, Juan Carlos; Amaral-Navarro, Andrea Celeste; Portillo, Erick
+- Licence: CC-BY-4.0
 
-- Source: zenodo zenodo:22314784, DOI https://doi.org/10.5281/zenodo.22314785, URL https://zenodo.org/doi/10.5281/zenodo.22314784
-- Title (repository metadata): Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity
-- Retrieved: 2026-11-03T23:58:32Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode); see LICENCE-source.txt.
-- Files: 4 of 4 original files (4,842,113,901 of 4,842,113,901 bytes), same relative paths as released.
-- Checksums: zenodo_22314784/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_md5_match": 4}.
-- Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 6 files) are not part of the release and are not included.
-
-## Privacy screen of the original files
-
-Every original file was screened (archives and office files member by member, HDF5/SNIRF and MAT strings, EDF headers, text). A file is left out when it holds a direct identifier: an e-mail address outside documentation files, a phone number, an identifier label (medical-record number, birth-date or patient-name labels), a filled person-name header field, a participant code that the BIDS conversion replaced by a pseudonym, an EDF patient field with a name or birth date, a camera photograph, or audio/video. Matched text is never recorded.
-- Left out: 0 files (0 bytes); reasons (files): none. List: zenodo_22314784/EXCLUDED.tsv.
-- Dates and times: 3 included files contain date strings (acquisition dates/times as released by the authors). They are kept unchanged in sourcedata; the BIDS files of this copy carry no recording dates.
-- The BIDS validator does not read sourcedata/.
-
-## Source files not included in this release
-
-The original upstream files that the BIDS conversion was made from (3 x .zip) are not part of this release; only the converted BIDS data are. The exact upstream source is cited in SourceDatasets and in the Source section above.
+Original upstream archives, non-BIDS native files, auxiliary documents, and subject-mapping crosswalks are omitted from `sourcedata/` in this BIDS deposit and remain available from the upstream repository above.

@@ -2,9 +2,6 @@
   "participant_id": {
     "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
   },
-  "original_id": {
-    "Description": "original_id as given in the source per-subject table or folder layout"
-  },
   "age": {
     "Description": "Age as given in the source (participants.tsv, or the recording file header)",
     "Units": "year"
