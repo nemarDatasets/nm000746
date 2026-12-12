@@ -1,4 +1,4 @@
-1.0.17 2026-12-11
+1.0.17 2026-12-12
   - Name set to "Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity" with matching README heading and .nemar/metadata.json title.
   - Pinned exact versioned SourceDatasets DOI (10.5281/zenodo.22314785, Version 1.0.0) and creator metadata.
   - Quarantined and removed 6 non-BIDS sourcedata/code clutter file(s) at HEAD and added .gitattributes keeping text/HTML metadata in regular Git.
