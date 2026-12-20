@@ -48,10 +48,11 @@ nm000746/
 ├── task-highcomplexity_events.json
 ├── task-lowcomplexity_events.json
 ├── task-restingstate_events.json
-├── sub-01/ .. sub-30/            # 30 participant directories (90 SNIRF runs under nirs/)
+├── sub-01/ .. sub-30/            # 30 participant directories
+│   └── nirs/                     # 90 runs: *_nirs.snirf, *_nirs.json, *_channels.tsv, *_events.tsv (task runs), *_coordsystem.json, *_optodes.tsv
 ├── derivatives/
 │   ├── fnirs-montage/            # Optode montage coordinate tables
-│   └── neuralreport/             # 4-file NeuralReport QC summary (28.64 h)
+│   └── neuralreport/             # dataset_description.json, README.md, summary.json, report.html
 ├── code/                         # Sanitized conversion, pipeline, paper_match, processing, and QC scripts
 └── sourcedata/
     ├── LICENCE-source.txt
