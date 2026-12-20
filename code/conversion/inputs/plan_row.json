@@ -13,6 +13,6 @@
  "size_gb": "4.84",
  "n_files": "4",
  "bids_compliant": "partial",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/zenodo/22314784",
+ "local_path": "<PATH_TO_DATA>",
  "title": "Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity"
 }

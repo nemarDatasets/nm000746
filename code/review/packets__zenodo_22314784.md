@@ -1,9 +1,9 @@
 # Review packet: zenodo_22314784
 
 - cid: zenodo:22314784 | family: snirf | census format: snirf | device: Artinis | licence: CC-BY-4.0 | census hours 28.64 | census participants 30
-- BIDS tree: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/zenodo_22314784/bids
-- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/911207ec88/scripts/fnirs_bids (commit 911207ec88)
-- dataset config: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/911207ec88/scripts/fnirs_bids/configs/zenodo_22314784.json
+- BIDS tree: <PATH_TO_DATA>
+- converter snapshot: <PATH_TO_DATA> (commit 911207ec88)
+- dataset config: <PATH_TO_DATA>
 
 ## Gate report
 ```json

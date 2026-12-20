@@ -2,7 +2,7 @@
 
 ## Overview and scope of this NEMAR deposit
 
-This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release derived from the public dataset "Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity" (`10.5281/zenodo.22314785`, Version `1.0.0`, https://zenodo.org/records/22314785). This BIDS-NIRS conversion includes all 30 participants and all 90 raw prefrontal fNIRS SNIRF recordings across `task-restingstate`, `task-lowcomplexity`, and `task-highcomplexity` (48 channels: 22 long and 2 short source-detector pairs across 757/843 nm wavelengths, recorded on Artinis Brite MKII; SNIRF headers store sampling rates of 25 Hz and 75.0002 Hz across runs with `MeasurementDate` coarsened to `2025-01-01`). `participants.tsv` provides `participant_id`, `age`, `sex`, and `handedness`. Upstream condition ZIP archives, Homer3 processed derivatives, group connectivity `.mat` matrices, `sourcedata/zenodo_22314784/participants.csv`, and `sourcedata/subject_map.tsv` are omitted.
+BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF 1.1) conversion of the public functional near-infrared spectroscopy (fNIRS) release **"Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity"** (`10.5281/zenodo.22314785`, Version `1.0.0`, https://zenodo.org/records/22314785). This release includes all `30` participants (`sub-01` through `sub-30`) and all `90` raw prefrontal fNIRS SNIRF recordings across `task-restingstate`, `task-lowcomplexity`, and `task-highcomplexity` (`48` channels per recording: 22 long-separation and 2 short-separation source-detector pairs across 757 and 843 nm wavelengths on an Artinis Brite MKII system, sampled at `25 Hz` in 83 runs and `75 Hz` [`75.0002 Hz` exact] in 7 runs, with `MeasurementDate` coarsened to `2025-01-01`). `participants.tsv` provides `participant_id`, `age`, `sex`, and `handedness`.
 
 ## Source and citation
 
@@ -11,29 +11,49 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 - **Source URL**: https://zenodo.org/records/22314785
 - **Pinned source version**: `1.0.0`
 - **Creators (repository metadata)**: Macias-Velasquez, Sharon; Guevara, Edgar; Medellín-Castillo, Hugo I.; Torres-Galván, Juan Carlos; Amaral-Navarro, Andrea Celeste; Portillo, Erick
-- **Licence**: `CC-BY-4.0`
+- **Licence**: `CC-BY-4.0` (full official text in `LICENSE`)
 - **How to cite**: Please cite Macias-Velasquez, S., Guevara, E., Medellín-Castillo, H. I., Torres-Galván, J. C., Amaral-Navarro, A. C., & Portillo, E. (2026). "Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity" (Zenodo Version 1.0.0, https://doi.org/10.5281/zenodo.22314785).
 
 ## Dataset summary (measured at HEAD)
 
-- **Modality**: Functional near-infrared spectroscopy (`nirs`, continuous-wave SNIRF)
-- **Participants**: 30 (`participants.tsv` columns: `participant_id`, `age`, `sex`, `handedness`)
-- **SNIRF recordings**: 90 files (`28.64` hours total)
-- **BIDS task labels**: `n/a`
-- **Channels per recording**: 48 optical channels (2 wavelengths)
-- **Sampling frequency**: 25 Hz, 75.0002 Hz
-- **Header acquisition dates (`MeasurementDate`)**: `2025-01-01` (coarsened so no day-level acquisition dates are retained)
+- **Modality**: Raw continuous-wave functional near-infrared spectroscopy (`DatasetType: "raw"`, `nirs`, SNIRF 1.1)
+- **Participants**: `30` (`sub-01`..`sub-30`, 0 BIDS session levels; `participants.tsv` columns: `participant_id`, `age`, `sex`, `handedness`)
+- **SNIRF recordings**: `90` recordings (`3` task runs per participant; `28.64` hours total)
+- **BIDS task labels**: `restingstate` (`task-restingstate`, 30 runs), `lowcomplexity` (`task-lowcomplexity`, 30 runs), `highcomplexity` (`task-highcomplexity`, 30 runs)
+- **Channels per recording**: `48` optical `NIRSCWAMPLITUDE` channels per recording (`24` source-detector pairs: 22 long + 2 short x `2` wavelengths 757/843 nm)
+- **Sampling frequencies**: `25 Hz` (83 recordings) and `75 Hz` (`75.0002 Hz` exact, 7 recordings: `sub-01` high/low, `sub-02` high/low, `sub-16` high, `sub-17` high, `sub-30` low)
+- **Header acquisition dates (`MeasurementDate`)**: `2025-01-01` (coarsened to year-only across all 90 SNIRF headers so no day- or month-level dates are retained)
 
 ## Licence and ethics
 
-- **Licence**: Distributed under `CC-BY-4.0`, matching the open licence of the upstream release.
-- **Ethics**: Approved by the Comité de Ética en Investigación, Hospital Central 'Dr. Ignacio Morones Prieto' (IRB protocol 24-CEI-001-20160427, confirmed verbatim by co-author Dr. Edgar Guevara); the Zenodo 1.0.0 record additionally states: "The study followed the Declaration of Helsinki and institutional data-confidentiality policies. Electronic informed consent was obtained before participation and data were handled anonymously."
+- **Licence**: Distributed under `CC-BY-4.0`, matching the open licence of the upstream Zenodo release (`LICENSE`).
+- **Ethics**: Approved by the Comité de Ética en Investigación, Hospital Central 'Dr. Ignacio Morones Prieto' (IRB protocol `24-CEI-001-20160427`, recorded in `dataset_description.json` `EthicsApprovals`); the Zenodo `1.0.0` record additionally states: *"The study followed the Declaration of Helsinki and institutional data-confidentiality policies. Electronic informed consent was obtained before participation and data were handled anonymously."*
 
-## Quality-control derivatives
+## Conversion, provenance, and `sourcedata/` inventory
 
-- `derivatives/neuralreport/` contains the 4-file automated BIDS quality-control summary (`dataset_description.json`, `README.md`, `summary.json`, and `report.html`) tracked in regular Git under the dataset's `CC-BY-4.0` licence; `derivatives/fnirs-montage/` holds optode montage coordinates.
+- Continuous-wave optical time-series samples, time vectors, optode/probe coordinates, and event onsets/durations were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling (`code/` contains the sanitized conversion, pipeline, paper-match, and QC scripts).
+- `sourcedata/` retains **2 plain-text provenance files**: `sourcedata/README` and `sourcedata/LICENCE-source.txt`. Upstream condition ZIP archives, Homer3 processed `.mat` derivatives, group connectivity matrices, the upstream `participants.csv` spreadsheet (already represented in root `participants.tsv`), and converter subject-mapping crosswalks are omitted from `sourcedata/` and remain available at https://doi.org/10.5281/zenodo.22314785.
+- `derivatives/neuralreport/` contains the 4-file automated BIDS quality-control summary (`dataset_description.json`, `README.md`, `summary.json`, and `report.html`), and `derivatives/fnirs-montage/` holds optode montage coordinate tables.
 
-## Conversion and provenance notes
+## Directory layout
 
-- Continuous-wave optical time-series samples, time vectors, optode/probe coordinates, and event onsets/durations were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling (`code/` documents the conversion scripts).
-- All unscreened or redundant upstream archives, native non-BIDS data copies, auxiliary documents, and subject crosswalk tables are omitted from `sourcedata/` and remain available at the cited upstream DOI.
+```text
+nm000746/
+├── dataset_description.json
+├── README
+├── CHANGES
+├── LICENSE
+├── participants.tsv
+├── participants.json
+├── task-highcomplexity_events.json
+├── task-lowcomplexity_events.json
+├── task-restingstate_events.json
+├── sub-01/ .. sub-30/            # 30 participant directories (90 SNIRF runs under nirs/)
+├── derivatives/
+│   ├── fnirs-montage/            # Optode montage coordinate tables
+│   └── neuralreport/             # 4-file NeuralReport QC summary (28.64 h)
+├── code/                         # Sanitized conversion, pipeline, paper_match, processing, and QC scripts
+└── sourcedata/
+    ├── LICENCE-source.txt
+    └── README
+```

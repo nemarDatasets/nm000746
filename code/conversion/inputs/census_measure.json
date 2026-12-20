@@ -1,7 +1,7 @@
 {
  "cid": "zenodo:22314784",
  "code": "census-2026-11-04c",
- "target_dir": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/zenodo/22314784",
+ "target_dir": "<PATH_TO_DATA>",
  "time": "2026-11-04T13:54:57Z",
  "recordings": [
   {
