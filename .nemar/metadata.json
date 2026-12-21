@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity",
-  "description": "A BIDS-NIRS conversion of a prefrontal functional near-infrared spectroscopy (fNIRS) dataset collected from 30 participants during haptic-enabled virtual assembly training. Each participant completed a resting-state recording and tasks at low and high complexity, yielding 90 SNIRF recordings. The dataset supports analysis of prefrontal functional connectivity as task complexity changes.",
-  "methods_description": "Continuous-wave fNIRS was recorded with an Artinis Brite MKII system. Each recording has 48 channels from 22 long-separation and 2 short-separation source-detector pairs at 757 and 843 nm. Sampling rates were 25 Hz or 75 Hz. Each participant performed resting-state, low-complexity and high-complexity tasks. Data were converted to BIDS-NIRS SNIRF without filtering or resampling.",
+  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 30 participants performing haptic-enabled virtual assembly training. Each participant completed a resting-state run and low- and high-complexity assembly task runs, for 90 recordings in total. Data were acquired with an Artinis Brite MKII system (48 channels, 757/843 nm, including short-separation channels). They are provided in BIDS-NIRS format with SNIRF files to support functional connectivity analyses across levels of task complexity.",
+  "methods_description": "Continuous-wave fNIRS was recorded over the prefrontal cortex with an Artinis Brite MKII system. The montage had 22 long-separation and 2 short-separation source-detector pairs at 757 and 843 nm, sampled at 25 Hz (83 runs) or 75 Hz (7 runs). Each participant completed three runs: resting state, low-complexity assembly and high-complexity assembly in a haptic-enabled virtual environment. Electronic informed consent was obtained, and the study followed the Declaration of Helsinki.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -70,13 +70,16 @@
       "term": "prefrontal cortex"
     },
     {
-      "term": "haptic virtual assembly"
+      "term": "virtual reality"
+    },
+    {
+      "term": "haptics"
     },
     {
       "term": "task complexity"
     },
     {
-      "term": "training"
+      "term": "assembly training"
     }
   ],
   "related_identifiers": [
@@ -120,5 +123,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "50984a5789744d3511963d7ed4398fdbe93fcb390ff6c86e87650e5139e638b5"
+  "source_hash": "3b100a2ea52deb582bc1f3fc856a6d5caf27a2e90acaa8c913f32f7440f27310"
 }
