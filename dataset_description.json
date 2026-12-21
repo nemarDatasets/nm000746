@@ -17,7 +17,7 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids converter (scripts/fnirs_bids)",
       "Version": "911207ec88",
       "CodeURL": "https://github.com/nemarDatasets/nm000746/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS"
@@ -34,7 +34,7 @@
   "Funding": [
     "SECIHTI"
   ],
-  "Version": "1.0.18",
+  "Version": "1.0.19",
   "EthicsApprovals": [
     "the IRB is called \"Comité de Ética en Investigación Hospital central 'Dr. Ignacio Morones Prieto' \" With the number 24-CEI-001-20160427."
   ]

@@ -1,3 +1,2 @@
-REVIEW FIX resolved and re-gated (coordinator, 2026-11-05T04:06:54Z)
-review: R6/reviews/zenodo_22314784.md
-verification: R6/reviews/verify/zenodo_22314784.md (VERIFY: RESOLVED, every P0/P1 checked against the current tree); GATE_OK on 911207ec88
+BIDS conversion and metadata verification summary: VERDICT=PASS / VERIFY=RESOLVED.
+Review notes: code/review/packets__zenodo_22314784.md, code/review/verify__zenodo_22314784.md, code/review/zenodo_22314784.md
