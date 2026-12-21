@@ -191,7 +191,7 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 ## Original description (repository metadata, shortened)
 
-Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity OVERVIEWRaw and Homer3-processed functional near-infrared spectroscopy (fNIRS) recordings from 30 novice participants who performed industrial assembly tasks of [...]
+Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity OVERVIEWRaw and Homer3-processed functional near-infrared spectroscopy (fNIRS) recordings from 30 novice participants who performed industrial assembly tasks of ...
 
 ## Source
 

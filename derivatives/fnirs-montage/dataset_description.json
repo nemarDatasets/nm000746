@@ -4,10 +4,9 @@
   "DatasetType": "derivative",
   "GeneratedBy": [
     {
-      "Name": "montage_coords (fNIRS geometry lane)",
-      "Version": "geomd0_v44",
-      "Description": "Optode and channel positions read from the SNIRF probe of each recording and mapped to fsaverage MRI coordinates by provenance tier (T1 reported MNI/Talairach, T2 landmark head frame registered to fsaverage, T3 10-05 labels at template positions, T4/T5 heuristic fits); see README.md. Raw files unchanged.",
-      "CodeManifestSHA256": "b86704e9eef5164d2b55f69388980abd29107c46712247126e3672094a3f2069"
+      "Name": "fNIRS montage coordinate mapper",
+      "Version": "1.0",
+      "Description": "Optode and channel positions read from the SNIRF probe of each recording and mapped to fsaverage MRI coordinates by provenance tier (T1 reported MNI/Talairach, T2 landmark head frame registered to fsaverage, T3 10-05 labels at template positions, T4/T5 heuristic fits); see README.md. Raw files unchanged."
     }
   ],
   "DatasetLinks": {
@@ -15,8 +14,7 @@
   },
   "SourceDatasets": [
     {
-      "URL": "bids:raw:",
-      "Version": "fbf1f2d3f7512ce51d82e95e2619afccef710d6f"
+      "URL": "bids:raw:"
     }
   ],
   "HowToAcknowledge": "Cite the source dataset (see ../../dataset_description.json)."
