@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity",
-  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 30 participants performing haptic-enabled virtual assembly training. Each participant completed a resting-state run and low- and high-complexity assembly task runs, enabling study of prefrontal functional connectivity across levels of task complexity. Data were recorded with an Artinis Brite MKII system and converted to BIDS-NIRS (SNIRF) format.",
-  "methods_description": "Continuous-wave fNIRS was recorded with an Artinis Brite MKII system at 757 and 843 nm, using 22 long-separation and 2 short-separation source-detector pairs (48 channels). Sampling rate was 25 Hz in most runs and 75 Hz in 7 runs. Each participant completed three runs: resting state, low-complexity and high-complexity virtual assembly.",
+  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 30 participants performing haptic-enabled virtual assembly training. Each participant completed a resting-state run plus low- and high-complexity assembly tasks, which supports analysis of prefrontal functional connectivity across task complexity. Data are provided in BIDS-NIRS format as SNIRF files, converted from the public Zenodo release.",
+  "methods_description": "Continuous-wave fNIRS was recorded with an Artinis Brite MKII system at 757 and 843 nm. Each recording has 24 source-detector pairs (22 long-separation and 2 short-separation), giving 48 channels, sampled at 25 Hz or 75 Hz. Each participant completed three runs: resting state, low complexity and high complexity. Signals were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -77,11 +77,6 @@
     },
     {
       "term": "task complexity"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -125,5 +120,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "d9320727845a6197d0fee33dbc84014630e122d4bee7c39a1263e830fe5da403"
+  "source_hash": "74448b2a54eebce398add233976cb91f88ff4e7cd84e22e1a539d57bcc1b0274"
 }
