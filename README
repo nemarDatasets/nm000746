@@ -37,7 +37,7 @@ BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF 1.1) conversion of the public functiona
 - Original `sourcedata/` provenance files were removed from this NEMAR copy on 2026-12-25. Upstream condition ZIP archives, Homer3 processed `.mat` derivatives, group connectivity matrices, and the upstream `participants.csv` spreadsheet remain available at https://doi.org/10.5281/zenodo.22314785.
 - `derivatives/neuralreport/` contains the 4-file automated BIDS quality-control summary (`dataset_description.json`, `README.md`, `summary.json`, and `report.html`), and `derivatives/fnirs-montage/` holds optode montage coordinate tables.
 
-Note: Any timestamps appearing in `derivatives/neuralreport/`, `code/`, or `sourcedata/` provenance records reflect automated QC processing or upstream download/retrieval times, not participant recording/acquisition dates.
+Note: Any timestamps appearing in `derivatives/neuralreport/` or `code/` reflect automated QC processing or upstream download/retrieval times, not participant recording/acquisition dates.
 
 ## Directory layout
 
@@ -62,4 +62,5 @@ nm000746/
 
 ## Known issues
 
-- Optode layout distances in the source montage reflect the upstream configuration as provided.
+- Optode layout distances in the source montage reflect the upstream configuration as provided; users applying Beer-Lambert / optical-density modeling should verify source-detector separations carefully (see CHANGES 1.0.6).
+- Automated QC identified 2 outlier recordings; see `derivatives/neuralreport/summary.json` for details.
