@@ -1,3 +1,6 @@
+1.0.22	2026-12-25
+	- Removed present-tense sourcedata/ references and directory-layout entry from README following the 2026-12-25 sourcedata/ removal; added Known issues note on optode layout distances.
+
 1.0.21	2026-12-25
 	- Removed personal contact e-mail addresses from four code/ scripts and cleaned dangling sourcedata/ path references in README.md and CHANGES.
 

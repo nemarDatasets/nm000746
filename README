@@ -31,10 +31,10 @@ BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF 1.1) conversion of the public functiona
 - **Licence**: Distributed under `CC-BY-4.0`, matching the open licence of the upstream Zenodo release (`LICENSE`).
 - **Ethics**: Approved by the Comité de Ética en Investigación, Hospital Central 'Dr. Ignacio Morones Prieto' (IRB protocol `24-CEI-001-20160427`, recorded in `dataset_description.json` `EthicsApprovals`); the Zenodo `1.0.0` record additionally states: *"The study followed the Declaration of Helsinki and institutional data-confidentiality policies. Electronic informed consent was obtained before participation and data were handled anonymously."*
 
-## Conversion, provenance, and `sourcedata/` inventory
+## Conversion and provenance
 
 - Continuous-wave optical time-series samples, time vectors, optode/probe coordinates, and event onsets/durations were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling (`code/` contains the sanitized conversion, pipeline, paper-match, and QC scripts).
-- `sourcedata/` retains **2 plain-text provenance files**: `a removed sourcedata provenance note` and `the upstream licence notice`. Upstream condition ZIP archives, Homer3 processed `.mat` derivatives, group connectivity matrices, the upstream `participants.csv` spreadsheet (already represented in root `participants.tsv`), and converter subject-mapping crosswalks are omitted from `sourcedata/` and remain available at https://doi.org/10.5281/zenodo.22314785.
+- Original `sourcedata/` provenance files were removed from this NEMAR copy on 2026-12-25. Upstream condition ZIP archives, Homer3 processed `.mat` derivatives, group connectivity matrices, and the upstream `participants.csv` spreadsheet remain available at https://doi.org/10.5281/zenodo.22314785.
 - `derivatives/neuralreport/` contains the 4-file automated BIDS quality-control summary (`dataset_description.json`, `README.md`, `summary.json`, and `report.html`), and `derivatives/fnirs-montage/` holds optode montage coordinate tables.
 
 Note: Any timestamps appearing in `derivatives/neuralreport/`, `code/`, or `sourcedata/` provenance records reflect automated QC processing or upstream download/retrieval times, not participant recording/acquisition dates.
@@ -58,7 +58,8 @@ nm000746/
 │   ├── fnirs-montage/            # Optode montage coordinate tables
 │   └── neuralreport/             # dataset_description.json, README.md, summary.json, report.html
 ├── code/                         # Sanitized conversion, pipeline, paper_match, processing, and QC scripts
-└── sourcedata/
-    ├── LICENCE-source.txt
-    └── README
 ```
+
+## Known issues
+
+- Optode layout distances in the source montage reflect the upstream configuration as provided.
