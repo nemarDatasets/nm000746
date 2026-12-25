@@ -1,9 +1,0 @@
-# Source provenance
-
-- Source title: Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity
-- Source DOI: https://doi.org/10.5281/zenodo.22314785 (Version `1.0.0`)
-- Source URL: https://zenodo.org/records/22314785
-- Creators (repository metadata): Macias-Velasquez, Sharon; Guevara, Edgar; Medellín-Castillo, Hugo I.; Torres-Galván, Juan Carlos; Amaral-Navarro, Andrea Celeste; Portillo, Erick
-- Licence: CC-BY-4.0
-
-Original upstream archives, non-BIDS native files, auxiliary documents, and subject-mapping crosswalks are omitted from `sourcedata/` in this BIDS deposit and remain available from the upstream repository above.

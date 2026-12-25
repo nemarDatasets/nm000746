@@ -1,5 +1,7 @@
 # Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 ## Overview and scope of this NEMAR deposit
 
 BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF 1.1) conversion of the public functional near-infrared spectroscopy (fNIRS) release **"Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity"** (`10.5281/zenodo.22314785`, Version `1.0.0`, https://zenodo.org/records/22314785). This release includes all `30` participants (`sub-01` through `sub-30`) and all `90` raw prefrontal fNIRS SNIRF recordings across `task-restingstate`, `task-lowcomplexity`, and `task-highcomplexity` (`48` channels per recording: 22 long-separation and 2 short-separation source-detector pairs across 757 and 843 nm wavelengths on an Artinis Brite MKII system, sampled at `25 Hz` in 83 runs and `75 Hz` [`75.0002 Hz` exact] in 7 runs, with `MeasurementDate` coarsened to `2025-01-01`). `participants.tsv` provides `participant_id`, `age`, `sex`, and `handedness`.
