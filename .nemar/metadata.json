@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity",
-  "description": "A BIDS-NIRS conversion of a prefrontal functional near-infrared spectroscopy (fNIRS) dataset from 30 participants performing haptic-enabled virtual assembly training. Each participant completed a resting-state recording and low- and high-complexity assembly tasks, giving 90 SNIRF recordings. The recordings were made to study prefrontal functional connectivity at three levels of task complexity.",
-  "methods_description": "Continuous-wave fNIRS was recorded with an Artinis Brite MKII system using 22 long-separation and 2 short-separation source-detector pairs at 757 and 843 nm (48 channels). Sampling was at 25 Hz in most runs and 75 Hz in 7 runs. Each participant completed resting-state, low-complexity and high-complexity task runs. Data were converted to BIDS-NIRS (SNIRF 1.1) without filtering or resampling.",
+  "description": "Raw continuous-wave prefrontal fNIRS recordings from 30 participants performing haptic-enabled virtual assembly training at three task levels (resting state, low complexity, high complexity). Data were acquired with an Artinis Brite MKII system using 22 long-separation and 2 short-separation channels at 757 and 843 nm. This is a BIDS-NIRS (SNIRF) conversion of the public Zenodo release, intended for studying prefrontal functional connectivity under varying task complexity.",
+  "methods_description": "Prefrontal fNIRS was recorded with an Artinis Brite MKII system (24 source-detector pairs: 22 long and 2 short separation; wavelengths 757 and 843 nm) at 25 Hz in most runs and 75 Hz in a few. Each participant completed resting-state, low-complexity, and high-complexity virtual assembly tasks with haptic feedback.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -70,18 +70,16 @@
       "term": "prefrontal cortex"
     },
     {
-      "term": "virtual assembly training"
+      "term": "virtual reality"
     },
     {
-      "term": "haptics"
+      "term": "haptic feedback"
     },
     {
       "term": "task complexity"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "assembly training"
     }
   ],
   "related_identifiers": [
@@ -125,5 +123,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "59d73219d6734faa58690bbe1fe4403bdcea74aee594ece255f6352ceff5de02"
+  "source_hash": "7c2968860602a0f72f98e1ce74d8e3f6b22dd2b9314764e76ff37fa7cbf2181b"
 }
