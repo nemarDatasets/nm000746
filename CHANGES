@@ -1,5 +1,5 @@
 1.0.23	2026-12-25
-	- Channel tables: marked 48 channels bad, 26 without usable light, 2 saturated and 20 probably saturated. README: new section Channel quality with the measures, the channels to check and the stretches of repeated samples. No recording changed.
+	- Channel tables: marked 46 channels bad, each for at least half of the recording: 11 constant, 13 dark without a visible heartbeat, 2 saturated and 20 probably saturated. README: new section Channel quality with the rule, its limits and the channels to check. No recording changed.
 	- Expanded README Known issues to note the Beer-Lambert optode-distance warning (CHANGES 1.0.6) and the 2 QC outlier recordings, removed the leftover sourcedata mention in the timestamp note, and corrected the 1.0.20 date.
 
 1.0.22	2026-12-25

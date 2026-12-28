@@ -16,10 +16,10 @@ S5_D5 757	NIRSCWAMPLITUDE	S5	D5	757.0	n/a	good	n/a
 S6_D5 757	NIRSCWAMPLITUDE	S6	D5	757.0	n/a	good	n/a
 S6_D6 757	NIRSCWAMPLITUDE	S6	D6	757.0	n/a	good	n/a
 S7_D6 757	NIRSCWAMPLITUDE	S7	D6	757.0	n/a	good	n/a
-S8_D6 757	NIRSCWAMPLITUDE	S8	D6	757.0	n/a	good	n/a
-S9_D6 757	NIRSCWAMPLITUDE	S9	D6	757.0	n/a	good	n/a
+S8_D6 757	NIRSCWAMPLITUDE	S8	D6	757.0	n/a	bad	No usable light: below 1% of the typical light for 100.0% of the recording, no heartbeat visible
+S9_D6 757	NIRSCWAMPLITUDE	S9	D6	757.0	n/a	bad	No usable light: below 1% of the typical light for 100.0% of the recording, no heartbeat visible
 S6_D7 757	NIRSCWAMPLITUDE	S6	D7	757.0	n/a	good	n/a
-S8_D7 757	NIRSCWAMPLITUDE	S8	D7	757.0	n/a	bad	No usable light (median intensity 0.04% and variation 0.00% of the median channel)
+S8_D7 757	NIRSCWAMPLITUDE	S8	D7	757.0	n/a	bad	Constant: no change within one-second windows for 100.0% of the recording
 S8_D8 757	NIRSCWAMPLITUDE	S8	D8	757.0	n/a	good	n/a
 S9_D8 757	NIRSCWAMPLITUDE	S9	D8	757.0	n/a	good	n/a
 S10_D8 757	NIRSCWAMPLITUDE	S10	D8	757.0	n/a	good	n/a
@@ -41,9 +41,9 @@ S6_D5 843	NIRSCWAMPLITUDE	S6	D5	843.0	n/a	good	n/a
 S6_D6 843	NIRSCWAMPLITUDE	S6	D6	843.0	n/a	good	n/a
 S7_D6 843	NIRSCWAMPLITUDE	S7	D6	843.0	n/a	good	n/a
 S8_D6 843	NIRSCWAMPLITUDE	S8	D6	843.0	n/a	good	n/a
-S9_D6 843	NIRSCWAMPLITUDE	S9	D6	843.0	n/a	good	n/a
+S9_D6 843	NIRSCWAMPLITUDE	S9	D6	843.0	n/a	bad	No usable light: below 1% of the typical light for 100.0% of the recording, no heartbeat visible
 S6_D7 843	NIRSCWAMPLITUDE	S6	D7	843.0	n/a	good	n/a
-S8_D7 843	NIRSCWAMPLITUDE	S8	D7	843.0	n/a	bad	No usable light (median intensity 0.04% and variation 0.07% of the median channel)
+S8_D7 843	NIRSCWAMPLITUDE	S8	D7	843.0	n/a	bad	Constant: no change within one-second windows for 91.1% of the recording
 S8_D8 843	NIRSCWAMPLITUDE	S8	D8	843.0	n/a	good	n/a
 S9_D8 843	NIRSCWAMPLITUDE	S9	D8	843.0	n/a	good	n/a
 S10_D8 843	NIRSCWAMPLITUDE	S10	D8	843.0	n/a	good	n/a

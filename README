@@ -67,52 +67,66 @@ nm000746/
 
 ## Channel quality
 
-In `*_channels.tsv`, 48 of the 4,320 channel entries in 20 recordings (9 participants) are marked `bad` because they are unusable for at least half of the recording. `status_description` gives the reason. No recording was changed.
+In `*_channels.tsv`, 46 of the 4,320 channel entries in 16 recordings (6 participants) are marked `bad`. `status_description` gives the reason. No recording was changed.
+
+Each recording was divided into windows of one second. The typical light of a recording is the median over its channels of each channel's median. A channel is marked `bad` if, for at least half of the windows, one of these holds:
+
+- it is constant, or it is bright and flat at a ceiling (standard deviation below 0.01% of the mean);
+- its mean is below 1% of the typical light, and no heartbeat is visible in its spectrum.
 
 | Reason | Channels | Recordings | Participants |
 | --- | --- | --- | --- |
-| No usable light | 26 | 11 | 6 |
-| Saturated at the ceiling | 2 | 1 | 1 |
-| Probably saturated | 20 | 10 | 4 |
+| Constant | 11 | 6 | 2 |
+| Saturated at about 0.95 | 2 | 1 | 1 |
+| Probably saturated at about 0.88 | 20 | 10 | 4 |
+| Dark, no heartbeat | 13 | 7 | 3 |
 
-**Low light.** In 64 channels (19 recordings, 8 participants), the median intensity is below 2% of the typical value, which is the median over the 48 channels of the same recording. In 25 of them the standard deviation is also below 1% of the typical value; these are marked `bad`. One more, S8_D7 843 in sub-29_task-highcomplexity, is just above that limit (1.03%) and is marked too, because 85% of its samples repeat the one before. In the table, the 26 bad channels are in bold. The other 38 are still marked `good`; check them before computing HbO and HbR.
+**Heartbeat test.** The spectrum is the median over segments of 25 seconds. At the pulse frequency common to the recording's channels (searched from 0.8 to 2 Hz), a peak at least twice as high as its surroundings counts as a heartbeat. The test needs a sampling rate of at least 8 Hz and two minutes of data, and it is used only where at least 80% of the channels with normal light pass it. Movement can hide a heartbeat, and channels close to the limit can fall on either side.
 
-| Recording | Low-light channels |
+**Dark channels.** The table lists the 34 channels below 1% of the typical light in at least half of the windows, apart from the constant ones. The 13 marked `bad` are in bold. The other 21 are still marked `good`, because a heartbeat is visible. They are weak; check them before computing HbO and HbR.
+
+| Recording | Dark channels |
 | --- | --- |
-| sub-01_task-restingstate | S1_D1 757 |
 | sub-22_task-lowcomplexity_acq-tf | S8_D6 757 |
-| sub-22_task-restingstate | **S8_D6 757** |
-| sub-23_task-highcomplexity | S6_D5 757 |
+| sub-22_task-restingstate | S8_D6 757 |
+| sub-23_task-highcomplexity | **S6_D5 757** |
 | sub-23_task-lowcomplexity_acq-tf | **S6_D5 757** |
-| sub-23_task-restingstate | S6_D5 757 |
+| sub-23_task-restingstate | **S6_D5 757** |
 | sub-26_task-highcomplexity | S8_D8 757, S8_D8 843 |
-| sub-26_task-lowcomplexity_acq-tf | **S8_D8 757**, **S8_D8 843** |
-| sub-26_task-restingstate | **S8_D8 757**, S8_D8 843 |
-| sub-27_task-highcomplexity | S4_D2 757, S5_D2 757 |
-| sub-28_task-highcomplexity | **S5_D2 757**, S6_D6 757, S6_D7 757, **S8_D6 757**, **S8_D6 843**, S8_D7 757, **S9_D6 757** |
-| sub-28_task-lowcomplexity_acq-tf | **S5_D2 757**, S6_D6 757, **S8_D6 757**, **S8_D6 843** |
-| sub-28_task-restingstate | S4_D2 757, S5_D2 757, S6_D6 757, **S8_D6 757**, **S8_D6 843** |
-| sub-29_task-highcomplexity | **S4_D2 757**, S6_D6 757, S8_D6 757, **S8_D7 757**, **S8_D7 843**, **S9_D6 757**, **S9_D6 843** |
-| sub-29_task-lowcomplexity_acq-tf | S1_D2 757, S4_D2 757, S5_D2 757, S6_D6 757, S8_D6 757, **S8_D7 757**, **S8_D7 843**, **S9_D6 757**, **S9_D6 843** |
-| sub-29_task-restingstate | S1_D2 757, S4_D2 757, S4_D2 843, S5_D2 757, S6_D6 757, S8_D6 757, S8_D6 843, **S8_D7 757**, **S8_D7 843**, S9_D6 757, S9_D6 843 |
-| sub-30_task-highcomplexity | S8_D7 757, S8_D7 843, S9_D6 757 |
-| sub-30_task-lowcomplexity_acq-tf | S8_D7 757, S9_D6 757 |
-| sub-30_task-restingstate | S8_D7 757, **S9_D6 757** |
+| sub-26_task-lowcomplexity_acq-tf | S8_D8 757, S8_D8 843 |
+| sub-26_task-restingstate | S8_D8 757, S8_D8 843 |
+| sub-27_task-highcomplexity | S5_D2 757 |
+| sub-28_task-highcomplexity | **S5_D2 757**, **S6_D6 757**, S6_D7 757, S8_D7 757 |
+| sub-28_task-lowcomplexity_acq-tf | **S5_D2 757** |
+| sub-28_task-restingstate | S5_D2 757 |
+| sub-29_task-highcomplexity | **S8_D6 757**, **S8_D7 843**, **S9_D6 757**, **S9_D6 843** |
+| sub-29_task-lowcomplexity_acq-tf | S5_D2 757, S8_D6 757, S9_D6 757, S9_D6 843 |
+| sub-29_task-restingstate | S5_D2 757, **S8_D6 757**, **S9_D6 757**, **S9_D6 843** |
+| sub-30_task-highcomplexity | S9_D6 757 |
+| sub-30_task-lowcomplexity_acq-tf | S9_D6 757 |
+| sub-30_task-restingstate | S8_D7 757, S9_D6 757 |
 
-**Saturation.** Each recording was divided into windows of one second. A window counts as flat if its standard deviation is below 0.01% of its mean. The channels below are bright and flat in at least half of the windows. S7_D4 in sub-28 stays at the ceiling of about 0.95. S10_D8 stays at about 0.88, and its values at 757 and 843 nm are nearly the same, so it is probably saturated too; this is not confirmed.
+**Constant and saturated channels.** S8_D6 in sub-28 and S8_D7 in sub-29 stay at or near the smallest stored value. S7_D4 in sub-28 stays at the ceiling of about 0.95. S10_D8 stays at about 0.88, and its values at 757 and 843 nm are nearly the same, so it is probably saturated too; this is not confirmed. All channels in this table are marked `bad`.
 
-| Recording | Flat bright channels |
+| Recording | Constant or saturated channels |
 | --- | --- |
-| sub-16_task-highcomplexity | **S10_D8 757**, **S10_D8 843** |
-| sub-16_task-lowcomplexity_acq-tf | **S10_D8 757**, **S10_D8 843** |
-| sub-16_task-restingstate | **S10_D8 757**, **S10_D8 843** |
-| sub-23_task-highcomplexity | **S10_D8 757**, **S10_D8 843** |
-| sub-23_task-lowcomplexity_acq-tf | **S10_D8 757**, **S10_D8 843** |
-| sub-23_task-restingstate | **S10_D8 757**, **S10_D8 843** |
-| sub-24_task-highcomplexity | **S10_D8 757**, **S10_D8 843** |
-| sub-24_task-lowcomplexity_acq-tf | **S10_D8 757**, **S10_D8 843** |
-| sub-24_task-restingstate | **S10_D8 757**, **S10_D8 843** |
-| sub-25_task-restingstate | **S10_D8 757**, **S10_D8 843** |
-| sub-28_task-lowcomplexity_acq-tf | **S7_D4 757**, **S7_D4 843** |
+| sub-16_task-highcomplexity | S10_D8 757, S10_D8 843 |
+| sub-16_task-lowcomplexity_acq-tf | S10_D8 757, S10_D8 843 |
+| sub-16_task-restingstate | S10_D8 757, S10_D8 843 |
+| sub-23_task-highcomplexity | S10_D8 757, S10_D8 843 |
+| sub-23_task-lowcomplexity_acq-tf | S10_D8 757, S10_D8 843 |
+| sub-23_task-restingstate | S10_D8 757, S10_D8 843 |
+| sub-24_task-highcomplexity | S10_D8 757, S10_D8 843 |
+| sub-24_task-lowcomplexity_acq-tf | S10_D8 757, S10_D8 843 |
+| sub-24_task-restingstate | S10_D8 757, S10_D8 843 |
+| sub-25_task-restingstate | S10_D8 757, S10_D8 843 |
+| sub-28_task-highcomplexity | S8_D6 757, S8_D6 843 |
+| sub-28_task-lowcomplexity_acq-tf | S7_D4 757, S7_D4 843, S8_D6 757, S8_D6 843 |
+| sub-28_task-restingstate | S8_D6 757, S8_D6 843 |
+| sub-29_task-highcomplexity | S8_D7 757 |
+| sub-29_task-lowcomplexity_acq-tf | S8_D7 757, S8_D7 843 |
+| sub-29_task-restingstate | S8_D7 757, S8_D7 843 |
+
+**No heartbeat in other channels.** In 38 more channels, no heartbeat is visible, but they get at least 1% of the typical light, so they are not marked. Number of channels by recording: sub-06_task-highcomplexity (1), sub-06_task-lowcomplexity_acq-tf (2), sub-14_task-highcomplexity (7), sub-14_task-lowcomplexity_acq-tf (1), sub-15_task-highcomplexity (5), sub-15_task-lowcomplexity_acq-tf (3), sub-22_task-highcomplexity (2), sub-22_task-lowcomplexity_acq-tf (2), sub-22_task-restingstate (2), sub-23_task-lowcomplexity_acq-tf (1), sub-25_task-lowcomplexity_acq-tf (1), sub-28_task-lowcomplexity_acq-tf (2), sub-29_task-highcomplexity (1), sub-29_task-lowcomplexity_acq-tf (1), sub-29_task-restingstate (1), sub-30_task-highcomplexity (3), sub-30_task-lowcomplexity_acq-tf (3).
 
 **Repeated samples.** In 8 recordings, all 48 channels hold the same values for longer than one second, 102 times and about 495 seconds in total: sub-23, sub-25, sub-27, sub-29 and sub-30 (low complexity) and sub-25, sub-28 and sub-29 (high complexity). The cause is not known.
