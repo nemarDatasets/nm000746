@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity",
-  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 30 participants performing haptic-enabled virtual assembly training. Each participant completed a resting-state run and low- and high-complexity task runs, giving 90 continuous-wave recordings. The data were acquired with an Artinis Brite MKII system and are organized in BIDS-NIRS (SNIRF) format, intended for studying prefrontal functional connectivity as task complexity changes.",
-  "methods_description": "Continuous-wave fNIRS was recorded over the prefrontal cortex with an Artinis Brite MKII system. The montage had 22 long-separation and 2 short-separation source-detector pairs at 757 and 843 nm, giving 48 channels. Sampling rates were 25 Hz (83 recordings) and 75 Hz (7 recordings). Each participant completed three runs: resting state, low-complexity assembly and high-complexity assembly.",
+  "description": "This dataset contains prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 30 participants performing haptic-enabled virtual assembly training. Recordings cover a resting-state condition and low- and high-complexity assembly tasks, and were used to study prefrontal functional connectivity at different levels of task complexity. Data were acquired with an Artinis Brite MKII system (757 and 843 nm, 22 long and 2 short-separation channels) and are organized in BIDS-NIRS format using SNIRF files.",
+  "methods_description": "Continuous-wave fNIRS was recorded over the prefrontal cortex with an Artinis Brite MKII system using 24 source-detector pairs (22 long-separation and 2 short-separation) at 757 and 843 nm, sampled at 25 Hz (83 recordings) or 75 Hz (7 recordings). Each participant completed three runs: resting state, low-complexity assembly, and high-complexity assembly. Electronic informed consent was obtained and ethics approval was granted by the hospital's research ethics committee.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -125,5 +125,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "d663461e62c91985897f6c5d7885d4b1e6423345f9945b5f3680b8ed34f47425"
+  "source_hash": "b7f2bd46886cf14dc4527d563f032f8ba135815ccea1248a36b06eb1aa4d8bf8"
 }
