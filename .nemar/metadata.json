@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity",
-  "description": "Raw continuous-wave prefrontal fNIRS recordings from 30 participants performing haptic-enabled virtual assembly training at three task levels (resting state, low complexity, high complexity). Data were acquired with an Artinis Brite MKII system using 22 long-separation and 2 short-separation channels at 757 and 843 nm. This is a BIDS-NIRS (SNIRF) conversion of the public Zenodo release, intended for studying prefrontal functional connectivity under varying task complexity.",
-  "methods_description": "Prefrontal fNIRS was recorded with an Artinis Brite MKII system (24 source-detector pairs: 22 long and 2 short separation; wavelengths 757 and 843 nm) at 25 Hz in most runs and 75 Hz in a few. Each participant completed resting-state, low-complexity, and high-complexity virtual assembly tasks with haptic feedback.",
+  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 30 participants performing haptic-enabled virtual assembly training. Each participant completed a resting-state run and low- and high-complexity task runs, giving 90 continuous-wave recordings. The data were acquired with an Artinis Brite MKII system and are organized in BIDS-NIRS (SNIRF) format, intended for studying prefrontal functional connectivity as task complexity changes.",
+  "methods_description": "Continuous-wave fNIRS was recorded over the prefrontal cortex with an Artinis Brite MKII system. The montage had 22 long-separation and 2 short-separation source-detector pairs at 757 and 843 nm, giving 48 channels. Sampling rates were 25 Hz (83 recordings) and 75 Hz (7 recordings). Each participant completed three runs: resting state, low-complexity assembly and high-complexity assembly.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -70,16 +70,18 @@
       "term": "prefrontal cortex"
     },
     {
-      "term": "virtual reality"
+      "term": "virtual assembly training"
     },
     {
-      "term": "haptic feedback"
+      "term": "haptics"
     },
     {
       "term": "task complexity"
     },
     {
-      "term": "assembly training"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -110,7 +112,7 @@
     "nirs"
   ],
   "sizes": [
-    "7.97 GB (185 files)"
+    "1.73 GB (91 files)"
   ],
   "formats": [
     ".html",
@@ -123,5 +125,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "7c2968860602a0f72f98e1ce74d8e3f6b22dd2b9314764e76ff37fa7cbf2181b"
+  "source_hash": "d663461e62c91985897f6c5d7885d4b1e6423345f9945b5f3680b8ed34f47425"
 }
