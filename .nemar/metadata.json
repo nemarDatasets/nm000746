@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Prefrontal fNIRS dataset: functional connectivity during haptic-enabled virtual assembly training at three levels of task complexity",
-  "description": "This dataset contains prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 30 participants performing haptic-enabled virtual assembly training. Recordings cover a resting-state condition and low- and high-complexity assembly tasks, and were used to study prefrontal functional connectivity at different levels of task complexity. Data were acquired with an Artinis Brite MKII system (757 and 843 nm, 22 long and 2 short-separation channels) and are organized in BIDS-NIRS format using SNIRF files.",
-  "methods_description": "Continuous-wave fNIRS was recorded over the prefrontal cortex with an Artinis Brite MKII system using 24 source-detector pairs (22 long-separation and 2 short-separation) at 757 and 843 nm, sampled at 25 Hz (83 recordings) or 75 Hz (7 recordings). Each participant completed three runs: resting state, low-complexity assembly, and high-complexity assembly. Electronic informed consent was obtained and ethics approval was granted by the hospital's research ethics committee.",
+  "description": "This dataset contains raw continuous-wave prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 30 participants performing haptic-enabled virtual assembly training. Each participant completed a resting-state task and low- and high-complexity assembly tasks, giving 90 SNIRF recordings in BIDS-NIRS format. The data support studies of prefrontal functional connectivity under varying task complexity.",
+  "methods_description": "Recordings were acquired with an Artinis Brite MKII system using 22 long-separation and 2 short-separation source-detector pairs at 757 and 843 nm, giving 48 channels sampled at 25 Hz (or 75 Hz in 7 runs). Each participant completed resting-state, low-complexity and high-complexity tasks. Data were converted to BIDS-NIRS (SNIRF 1.1) without filtering or resampling, and channel quality was flagged in channels.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -64,10 +64,15 @@
       "term": "fNIRS"
     },
     {
-      "term": "functional connectivity"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "prefrontal cortex"
+    },
+    {
+      "term": "functional connectivity"
     },
     {
       "term": "virtual assembly training"
@@ -77,11 +82,6 @@
     },
     {
       "term": "task complexity"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -125,5 +125,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "b7f2bd46886cf14dc4527d563f032f8ba135815ccea1248a36b06eb1aa4d8bf8"
+  "source_hash": "1e5d252e442f2bb0426f03883fcfd61fb6c1e63edd95f7740cf9e853b54034eb"
 }
